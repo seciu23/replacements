@@ -1,0 +1,8134 @@
+[
+  {
+    "original": "class_310",
+    "replacement": "MinecraftClient"
+  },
+  {
+    "original": "class_5253",
+    "replacement": "ColorHelper"
+  },
+  {
+    "original": "method_7911",
+    "replacement": "getOrCreateSubNbt"
+  },
+  {
+    "original": "method_19267",
+    "replacement": "isFood"
+  },
+  {
+    "original": "method_19263",
+    "replacement": "isFood"
+  },
+  {
+    "original": "method_36601",
+    "replacement": "getBlockStateAtPos"
+  },
+  {
+    "original": "method_20620",
+    "replacement": "teleport"
+  },
+  {
+    "original": "import net.minecraft.ColorHelper;",
+    "replacement": "import net.minecraft.util.math.ColorHelper;"
+  },
+  {
+    "original": "class_3298",
+    "replacement": "Resource"
+  },
+  {
+    "original": "import net.minecraft.Resource;",
+    "replacement": "import net.minecraft.resource.Resource;"
+  },
+  {
+    "original": "class_5912",
+    "replacement": "ResourceFactory"
+  },
+  {
+    "original": "import net.minecraft.ResourceFactory;",
+    "replacement": "import net.minecraft.resource.ResourceFactory;"
+  },
+  {
+    "original": "class_5611",
+    "replacement": "Vector2f"
+  },
+  {
+    "original": "import net.minecraft.Vector2f;",
+    "replacement": "import net.minecraft.client.util.math.Vector2f;"
+  },
+  {
+    "original": "class_3545",
+    "replacement": "Pair"
+  },
+  {
+    "original": "import net.minecraft.Pair;",
+    "replacement": "import net.minecraft.util.Pair;"
+  },
+  {
+    "original": "class_5520",
+    "replacement": "SocialInteractionsManager"
+  },
+  {
+    "original": "import net.minecraft.SocialInteractionsManager;",
+    "replacement": "import net.minecraft.client.network.SocialInteractionsManager;"
+  },
+  {
+    "original": "class_7569",
+    "replacement": "ReporterEnvironment"
+  },
+  {
+    "original": "import net.minecraft.ReporterEnvironment;",
+    "replacement": "import net.minecraft.client.session.report.ReporterEnvironment;"
+  },
+  {
+    "original": "class_7574",
+    "replacement": "AbuseReportContext"
+  },
+  {
+    "original": "import net.minecraft.AbuseReportContext;",
+    "replacement": "import net.minecraft.client.session.report.AbuseReportContext;"
+  },
+  {
+    "original": "class_7853",
+    "replacement": "ProfileKeys"
+  },
+  {
+    "original": "import net.minecraft.ProfileKeys;",
+    "replacement": "import net.minecraft.client.session.ProfileKeys;"
+  },
+  {
+    "original": "class_7202",
+    "replacement": "PendingUpdateManager"
+  },
+  {
+    "original": "import net.minecraft.PendingUpdateManager;",
+    "replacement": "import net.minecraft.client.network.PendingUpdateManager;"
+  },
+  {
+    "original": "class_7204",
+    "replacement": "SequencedPacketCreator"
+  },
+  {
+    "original": "import net.minecraft.SequencedPacketCreator;",
+    "replacement": "import net.minecraft.client.network.SequencedPacketCreator;"
+  },
+  {
+    "original": "class_744",
+    "replacement": "Input"
+  },
+  {
+    "original": "import net.minecraft.Input;",
+    "replacement": "import net.minecraft.client.input.Input;"
+  },
+  {
+    "original": "class_276",
+    "replacement": "Framebuffer"
+  },
+  {
+    "original": "import net.minecraft.Framebuffer;",
+    "replacement": "import net.minecraft.client.gl.Framebuffer;"
+  },
+  {
+    "original": "class_1427",
+    "replacement": "GolemEntity"
+  },
+  {
+    "original": "import net.minecraft.GolemEntity;",
+    "replacement": "import net.minecraft.entity.passive.GolemEntity;"
+  },
+  {
+    "original": "class_1531",
+    "replacement": "ArmorStandEntity"
+  },
+  {
+    "original": "import net.minecraft.ArmorStandEntity;",
+    "replacement": "import net.minecraft.entity.decoration.ArmorStandEntity;"
+  },
+  {
+    "original": "class_1646",
+    "replacement": "VillagerEntity"
+  },
+  {
+    "original": "import net.minecraft.VillagerEntity;",
+    "replacement": "import net.minecraft.entity.passive.VillagerEntity;"
+  },
+  {
+    "original": "class_2558",
+    "replacement": "ClickEvent"
+  },
+  {
+    "original": "import net.minecraft.ClickEvent;",
+    "replacement": "import net.minecraft.text.ClickEvent;"
+  },
+  {
+    "original": "class_2568",
+    "replacement": "HoverEvent"
+  },
+  {
+    "original": "import net.minecraft.HoverEvent;",
+    "replacement": "import net.minecraft.text.HoverEvent;"
+  },
+  {
+    "original": "class_2371",
+    "replacement": "DefaultedList"
+  },
+  {
+    "original": "import net.minecraft.DefaultedList;",
+    "replacement": "import net.minecraft.util.collection.DefaultedList;"
+  },
+  {
+    "original": "class_2404",
+    "replacement": "FluidBlock"
+  },
+  {
+    "original": "import net.minecraft.FluidBlock;",
+    "replacement": "import net.minecraft.block.FluidBlock;"
+  },
+  {
+    "original": "class_268",
+    "replacement": "Team"
+  },
+  {
+    "original": "import net.minecraft.Team;",
+    "replacement": "import net.minecraft.scoreboard.Team;"
+  },
+  {
+    "original": "class_241",
+    "replacement": "Vec2f"
+  },
+  {
+    "original": "import net.minecraft.Vec2f;",
+    "replacement": "import net.minecraft.util.math.Vec2f;"
+  },
+  {
+    "original": "class_2703",
+    "replacement": "PlayerListS2CPacket"
+  },
+  {
+    "original": "import net.minecraft.PlayerListS2CPacket;",
+    "replacement": "import net.minecraft.network.packet.s2c.play.PlayerListS2CPacket;"
+  },
+  {
+    "original": "class_7828",
+    "replacement": "PlayerRemoveS2CPacket"
+  },
+  {
+    "original": "import net.minecraft.PlayerRemoveS2CPacket;",
+    "replacement": "import net.minecraft.network.packet.s2c.play.PlayerRemoveS2CPacket;"
+  },
+  {
+    "original": "class_1541",
+    "replacement": "TntEntity"
+  },
+  {
+    "original": "import net.minecraft.TntEntity;",
+    "replacement": "import net.minecraft.entity.TntEntity;"
+  },
+  {
+    "original": "class_1548",
+    "replacement": "CreeperEntity"
+  },
+  {
+    "original": "import net.minecraft.CreeperEntity;",
+    "replacement": "import net.minecraft.entity.mob.CreeperEntity;"
+  },
+  {
+    "original": "class_2626",
+    "replacement": "BlockUpdateS2CPacket"
+  },
+  {
+    "original": "import net.minecraft.BlockUpdateS2CPacket;",
+    "replacement": "import net.minecraft.network.packet.s2c.play.BlockUpdateS2CPacket;"
+  },
+  {
+    "original": "class_1921",
+    "replacement": "RenderLayer"
+  },
+  {
+    "original": "import net.minecraft.RenderLayer;",
+    "replacement": "import net.minecraft.client.render.RenderLayer;"
+  },
+  {
+    "original": "class_7439",
+    "replacement": "GameMessageS2CPacket"
+  },
+  {
+    "original": "import net.minecraft.GameMessageS2CPacket;",
+    "replacement": "import net.minecraft.network.packet.s2c.play.GameMessageS2CPacket;"
+  },
+  {
+    "original": "class_2540",
+    "replacement": "PacketByteBuf"
+  },
+  {
+    "original": "import net.minecraft.PacketByteBuf;",
+    "replacement": "import net.minecraft.network.PacketByteBuf;"
+  },
+  {
+    "original": "class_1656",
+    "replacement": "PlayerAbilities"
+  },
+  {
+    "original": "import net.minecraft.PlayerAbilities;",
+    "replacement": "import net.minecraft.entity.player.PlayerAbilities;"
+  },
+  {
+    "original": "class_1753",
+    "replacement": "BowItem"
+  },
+  {
+    "original": "import net.minecraft.BowItem;",
+    "replacement": "import net.minecraft.item.BowItem;"
+  },
+  {
+    "original": "class_1764",
+    "replacement": "CrossbowItem"
+  },
+  {
+    "original": "import net.minecraft.CrossbowItem;",
+    "replacement": "import net.minecraft.item.CrossbowItem;"
+  },
+  {
+    "original": "class_1835",
+    "replacement": "TridentItem"
+  },
+  {
+    "original": "import net.minecraft.TridentItem;",
+    "replacement": "import net.minecraft.item.TridentItem;"
+  },
+  {
+    "original": "class_2639",
+    "replacement": "CommandSuggestionsS2CPacket"
+  },
+  {
+    "original": "import net.minecraft.CommandSuggestionsS2CPacket;",
+    "replacement": "import net.minecraft.network.packet.s2c.play.CommandSuggestionsS2CPacket;"
+  },
+  {
+    "original": "class_2805",
+    "replacement": "RequestCommandCompletionsC2SPacket"
+  },
+  {
+    "original": "import net.minecraft.RequestCommandCompletionsC2SPacket;",
+    "replacement": "import net.minecraft.network.packet.c2s.play.RequestCommandCompletionsC2SPacket;"
+  },
+  {
+    "original": "class_1776",
+    "replacement": "EnderPearlItem"
+  },
+  {
+    "original": "import net.minecraft.EnderPearlItem;",
+    "replacement": "import net.minecraft.item.EnderPearlItem;"
+  },
+  {
+    "original": "class_1536",
+    "replacement": "FishingBobberEntity"
+  },
+  {
+    "original": "import net.minecraft.FishingBobberEntity;",
+    "replacement": "import net.minecraft.entity.projectile.FishingBobberEntity;"
+  },
+  {
+    "original": "class_2767",
+    "replacement": "PlaySoundS2CPacket"
+  },
+  {
+    "original": "import net.minecraft.PlaySoundS2CPacket;",
+    "replacement": "import net.minecraft.network.packet.s2c.play.PlaySoundS2CPacket;"
+  },
+  {
+    "original": "class_1781",
+    "replacement": "FireworkRocketItem"
+  },
+  {
+    "original": "import net.minecraft.FireworkRocketItem;",
+    "replacement": "import net.minecraft.item.FireworkRocketItem;"
+  },
+  {
+    "original": "class_463",
+    "replacement": "AbstractCommandBlockScreen"
+  },
+  {
+    "original": "import net.minecraft.AbstractCommandBlockScreen;",
+    "replacement": "import net.minecraft.client.gui.screen.ingame.AbstractCommandBlockScreen;"
+  },
+  {
+    "original": "class_471",
+    "replacement": "AnvilScreen"
+  },
+  {
+    "original": "import net.minecraft.AnvilScreen;",
+    "replacement": "import net.minecraft.client.gui.screen.ingame.AnvilScreen;"
+  },
+  {
+    "original": "class_497",
+    "replacement": "StructureBlockScreen"
+  },
+  {
+    "original": "import net.minecraft.StructureBlockScreen;",
+    "replacement": "import net.minecraft.client.gui.screen.ingame.StructureBlockScreen;"
+  },
+  {
+    "original": "class_498",
+    "replacement": "SignEditScreen"
+  },
+  {
+    "original": "import net.minecraft.SignEditScreen;",
+    "replacement": "import net.minecraft.client.gui.screen.ingame.SignEditScreen;"
+  },
+  {
+    "original": "class_2761",
+    "replacement": "WorldTimeUpdateS2CPacket"
+  },
+  {
+    "original": "import net.minecraft.WorldTimeUpdateS2CPacket;",
+    "replacement": "import net.minecraft.network.packet.s2c.play.WorldTimeUpdateS2CPacket;"
+  },
+  {
+    "original": "class_630",
+    "replacement": "ModelPart"
+  },
+  {
+    "original": "import net.minecraft.ModelPart;",
+    "replacement": "import net.minecraft.client.model.ModelPart;"
+  },
+  {
+    "original": "class_892",
+    "replacement": "EndCrystalEntityRenderer"
+  },
+  {
+    "original": "import net.minecraft.EndCrystalEntityRenderer;",
+    "replacement": "import net.minecraft.client.render.entity.EndCrystalEntityRenderer;"
+  },
+  {
+    "original": "class_3481",
+    "replacement": "BlockTags"
+  },
+  {
+    "original": "import net.minecraft.BlockTags;",
+    "replacement": "import net.minecraft.registry.tag.BlockTags;"
+  },
+  {
+    "original": "class_1690",
+    "replacement": "BoatEntity"
+  },
+  {
+    "original": "import net.minecraft.BoatEntity;",
+    "replacement": "import net.minecraft.entity.vehicle.BoatEntity;"
+  },
+  {
+    "original": "class_1682",
+    "replacement": "ThrownEntity"
+  },
+  {
+    "original": "import net.minecraft.ThrownEntity;",
+    "replacement": "import net.minecraft.entity.projectile.thrown.ThrownEntity;"
+  },
+  {
+    "original": "class_2619",
+    "replacement": "JukeboxBlockEntity"
+  },
+  {
+    "original": "import net.minecraft.JukeboxBlockEntity;",
+    "replacement": "import net.minecraft.block.entity.JukeboxBlockEntity;"
+  },
+  {
+    "original": "class_3720",
+    "replacement": "BlastFurnaceBlockEntity"
+  },
+  {
+    "original": "import net.minecraft.BlastFurnaceBlockEntity;",
+    "replacement": "import net.minecraft.block.entity.BlastFurnaceBlockEntity;"
+  },
+  {
+    "original": "class_3723",
+    "replacement": "SmokerBlockEntity"
+  },
+  {
+    "original": "import net.minecraft.SmokerBlockEntity;",
+    "replacement": "import net.minecraft.block.entity.SmokerBlockEntity;"
+  },
+  {
+    "original": "class_4482",
+    "replacement": "BeehiveBlockEntity"
+  },
+  {
+    "original": "import net.minecraft.BeehiveBlockEntity;",
+    "replacement": "import net.minecraft.block.entity.BeehiveBlockEntity;"
+  },
+  {
+    "original": "class_429",
+    "replacement": "OptionsScreen"
+  },
+  {
+    "original": "import net.minecraft.OptionsScreen;",
+    "replacement": "import net.minecraft.client.gui.screen.option.OptionsScreen;"
+  },
+  {
+    "original": "class_500",
+    "replacement": "MultiplayerScreen"
+  },
+  {
+    "original": "import net.minecraft.MultiplayerScreen;",
+    "replacement": "import net.minecraft.client.gui.screen.multiplayer.MultiplayerScreen;"
+  },
+  {
+    "original": "class_526",
+    "replacement": "SelectWorldScreen"
+  },
+  {
+    "original": "import net.minecraft.SelectWorldScreen;",
+    "replacement": "import net.minecraft.client.gui.screen.world.SelectWorldScreen;"
+  },
+  {
+    "original": "class_342",
+    "replacement": "TextFieldWidget"
+  },
+  {
+    "original": "import net.minecraft.TextFieldWidget;",
+    "replacement": "import net.minecraft.client.gui.widget.TextFieldWidget;"
+  },
+  {
+    "original": "class_364",
+    "replacement": "Element"
+  },
+  {
+    "original": "import net.minecraft.Element;",
+    "replacement": "import net.minecraft.client.gui.Element;"
+  },
+  {
+    "original": "class_4717",
+    "replacement": "ChatInputSuggestor"
+  },
+  {
+    "original": "import net.minecraft.ChatInputSuggestor;",
+    "replacement": "import net.minecraft.client.gui.screen.ChatInputSuggestor;"
+  },
+  {
+    "original": "class_2678",
+    "replacement": "GameJoinS2CPacket"
+  },
+  {
+    "original": "import net.minecraft.GameJoinS2CPacket;",
+    "replacement": "import net.minecraft.network.packet.s2c.play.GameJoinS2CPacket;"
+  },
+  {
+    "original": "class_418",
+    "replacement": "DeathScreen"
+  },
+  {
+    "original": "import net.minecraft.DeathScreen;",
+    "replacement": "import net.minecraft.client.gui.screen.DeathScreen;"
+  },
+  {
+    "original": "class_1308",
+    "replacement": "MobEntity"
+  },
+  {
+    "original": "import net.minecraft.MobEntity;",
+    "replacement": "import net.minecraft.entity.mob.MobEntity;"
+  },
+  {
+    "original": "class_1671",
+    "replacement": "FireworkRocketEntity"
+  },
+  {
+    "original": "import net.minecraft.FireworkRocketEntity;",
+    "replacement": "import net.minecraft.entity.projectile.FireworkRocketEntity;"
+  },
+  {
+    "original": "class_281",
+    "replacement": "ShaderStage"
+  },
+  {
+    "original": "import net.minecraft.ShaderStage;",
+    "replacement": "import net.minecraft.client.gl.ShaderStage;"
+  },
+  {
+    "original": "class_1806",
+    "replacement": "FilledMapItem"
+  },
+  {
+    "original": "import net.minecraft.FilledMapItem;",
+    "replacement": "import net.minecraft.item.FilledMapItem;"
+  },
+  {
+    "original": "class_743",
+    "replacement": "KeyboardInput"
+  },
+  {
+    "original": "import net.minecraft.KeyboardInput;",
+    "replacement": "import net.minecraft.client.input.KeyboardInput;"
+  },
+  {
+    "original": "class_2583",
+    "replacement": "Style"
+  },
+  {
+    "original": "import net.minecraft.Style;",
+    "replacement": "import net.minecraft.text.Style;"
+  },
+  {
+    "original": "class_4011",
+    "replacement": "ResourceReload"
+  },
+  {
+    "original": "import net.minecraft.ResourceReload;",
+    "replacement": "import net.minecraft.resource.ResourceReload;"
+  },
+  {
+    "original": "class_425",
+    "replacement": "SplashOverlay"
+  },
+  {
+    "original": "import net.minecraft.SplashOverlay;",
+    "replacement": "import net.minecraft.client.gui.screen.SplashOverlay;"
+  },
+  {
+    "original": "class_442",
+    "replacement": "TitleScreen"
+  },
+  {
+    "original": "import net.minecraft.TitleScreen;",
+    "replacement": "import net.minecraft.client.gui.screen.TitleScreen;"
+  },
+  {
+    "original": "class_1071",
+    "replacement": "PlayerSkinProvider"
+  },
+  {
+    "original": "import net.minecraft.PlayerSkinProvider;",
+    "replacement": "import net.minecraft.client.texture.PlayerSkinProvider;"
+  },
+  {
+    "original": "class_6360",
+    "replacement": "ResourceReloadLogger"
+  },
+  {
+    "original": "import net.minecraft.ResourceReloadLogger;",
+    "replacement": "import net.minecraft.client.resource.ResourceReloadLogger;"
+  },
+  {
+    "original": "method_42474",
+    "replacement": "getGuiScale"
+  },
+  {
+    "original": "method_1255",
+    "replacement": "set"
+  },
+  {
+    "original": "method_35657",
+    "replacement": "set"
+  },
+  {
+    "original": "method_1251",
+    "replacement": "set"
+  },
+  {
+    "original": "method_1253",
+    "replacement": "set"
+  },
+  {
+    "original": "method_10862",
+    "replacement": "setStyle"
+  },
+  {
+    "original": "method_10977",
+    "replacement": "withColor"
+  },
+  {
+    "original": "method_27693",
+    "replacement": "append"
+  },
+  {
+    "original": "method_4307",
+    "replacement": "getWidth"
+  },
+  {
+    "original": "method_4323",
+    "replacement": "getHeight"
+  },
+  {
+    "original": "method_48344",
+    "replacement": "getAbgr"
+  },
+  {
+    "original": "method_4524",
+    "replacement": "upload"
+  },
+  {
+    "original": "method_14482",
+    "replacement": "getInputStream"
+  },
+  {
+    "original": "method_42495",
+    "replacement": "getMouseSensitivity"
+  },
+  {
+    "original": "method_27764",
+    "replacement": "getArgb"
+  },
+  {
+    "original": "method_12365",
+    "replacement": "getMode"
+  },
+  {
+    "original": "method_46532",
+    "replacement": "create"
+  },
+  {
+    "original": "method_44599",
+    "replacement": "create"
+  },
+  {
+    "original": "method_44586",
+    "replacement": "ofIntegratedServer"
+  },
+  {
+    "original": "method_1447",
+    "replacement": "createFromCode"
+  },
+  {
+    "original": "method_1441",
+    "replacement": "getTranslationKey"
+  },
+  {
+    "original": "method_41937",
+    "replacement": "incrementSequence"
+  },
+  {
+    "original": "method_41942",
+    "replacement": "getSequence"
+  },
+  {
+    "original": "method_1522",
+    "replacement": "getFramebuffer"
+  },
+  {
+    "original": "method_1235",
+    "replacement": "beginWrite"
+  },
+  {
+    "original": "method_10949",
+    "replacement": "withHoverEvent"
+  },
+  {
+    "original": "method_10958",
+    "replacement": "withClickEvent"
+  },
+  {
+    "original": "method_8428",
+    "replacement": "getScoreboard"
+  },
+  {
+    "original": "method_1114",
+    "replacement": "getDisplayName"
+  },
+  {
+    "original": "method_15442",
+    "replacement": "getLeft"
+  },
+  {
+    "original": "method_15441",
+    "replacement": "getRight"
+  },
+  {
+    "original": "method_5577",
+    "replacement": "getDurationText"
+  },
+  {
+    "original": "method_54719",
+    "replacement": "getTickManager"
+  },
+  {
+    "original": "method_54748",
+    "replacement": "getTickRate"
+  },
+  {
+    "original": "method_1542",
+    "replacement": "isInSingleplayer"
+  },
+  {
+    "original": "method_2911",
+    "replacement": "syncSelectedSlot"
+  },
+  {
+    "original": "method_10086",
+    "replacement": "up"
+  },
+  {
+    "original": "method_5735",
+    "replacement": "getHorizontalFacing"
+  },
+  {
+    "original": "method_1204",
+    "replacement": "getPlayerList"
+  },
+  {
+    "original": "method_1197",
+    "replacement": "getName"
+  },
+  {
+    "original": "method_1159",
+    "replacement": "getTeams"
+  },
+  {
+    "original": "method_5802",
+    "replacement": "getRotationClient"
+  },
+  {
+    "original": "method_36172",
+    "replacement": "changesLook"
+  },
+  {
+    "original": "method_14833",
+    "replacement": "getId"
+  },
+  {
+    "original": "method_4757",
+    "replacement": "master"
+  },
+  {
+    "original": "method_46330",
+    "replacement": "getPlayerAdditionEntries"
+  },
+  {
+    "original": "method_7942",
+    "replacement": "hasEnchantments"
+  },
+  {
+    "original": "method_5439",
+    "replacement": "size"
+  },
+  {
+    "original": "method_7376",
+    "replacement": "getEmptySlot"
+  },
+  {
+    "original": "method_7687",
+    "replacement": "getProtection"
+  },
+  {
+    "original": "method_26353",
+    "replacement": "getToughness"
+  },
+  {
+    "original": "method_7904",
+    "replacement": "isCoolingDown"
+  },
+  {
+    "original": "method_5573",
+    "replacement": "isBeneficial"
+  },
+  {
+    "original": "method_11175",
+    "replacement": "getX"
+  },
+  {
+    "original": "method_11174",
+    "replacement": "getY"
+  },
+  {
+    "original": "method_11176",
+    "replacement": "getZ"
+  },
+  {
+    "original": "method_11308",
+    "replacement": "getState"
+  },
+  {
+    "original": "method_11309",
+    "replacement": "getPos"
+  },
+  {
+    "original": "method_34255",
+    "replacement": "getCursorStack"
+  },
+  {
+    "original": "method_49042",
+    "replacement": "getDebugQuads"
+  },
+  {
+    "original": "method_23594",
+    "replacement": "getLines"
+  },
+  {
+    "original": "method_11052",
+    "replacement": "write"
+  },
+  {
+    "original": "method_10816",
+    "replacement": "readVarInt"
+  },
+  {
+    "original": "method_10818",
+    "replacement": "readEnumConstant"
+  },
+  {
+    "original": "method_5897",
+    "replacement": "getName"
+  },
+  {
+    "original": "method_1536",
+    "replacement": "doAttack"
+  },
+  {
+    "original": "method_2897",
+    "replacement": "stopUsingItem"
+  },
+  {
+    "original": "method_7722",
+    "replacement": "getPullProgress"
+  },
+  {
+    "original": "method_6048",
+    "replacement": "getItemUseTime"
+  },
+  {
+    "original": "method_7781",
+    "replacement": "isCharged"
+  },
+  {
+    "original": "method_42524",
+    "replacement": "getMaxFps"
+  },
+  {
+    "original": "method_1493",
+    "replacement": "isPaused"
+  },
+  {
+    "original": "method_11397",
+    "replacement": "getSuggestions"
+  },
+  {
+    "original": "method_17940",
+    "replacement": "getLengthY"
+  },
+  {
+    "original": "method_1011",
+    "replacement": "contract"
+  },
+  {
+    "original": "method_7331",
+    "replacement": "requestRespawn"
+  },
+  {
+    "original": "method_41931",
+    "replacement": "sendSequencedPacket"
+  },
+  {
+    "original": "method_11894",
+    "replacement": "getSound"
+  },
+  {
+    "original": "method_11890",
+    "replacement": "getX"
+  },
+  {
+    "original": "method_11889",
+    "replacement": "getY"
+  },
+  {
+    "original": "method_11893",
+    "replacement": "getZ"
+  },
+  {
+    "original": "method_5762",
+    "replacement": "addVelocity"
+  },
+  {
+    "original": "method_37268",
+    "replacement": "horizontalLengthSquared"
+  },
+  {
+    "original": "method_1429",
+    "replacement": "getDefaultKey"
+  },
+  {
+    "original": "method_8435",
+    "replacement": "setTimeOfDay"
+  },
+  {
+    "original": "method_8519",
+    "replacement": "setRainGradient"
+  },
+  {
+    "original": "method_8496",
+    "replacement": "setThunderGradient"
+  },
+  {
+    "original": "method_36171",
+    "replacement": "changesPosition"
+  },
+  {
+    "original": "method_27765",
+    "replacement": "getRed"
+  },
+  {
+    "original": "method_27766",
+    "replacement": "getGreen"
+  },
+  {
+    "original": "method_27767",
+    "replacement": "getBlue"
+  },
+  {
+    "original": "method_23155",
+    "replacement": "getYOffset"
+  },
+  {
+    "original": "method_22698",
+    "replacement": "render"
+  },
+  {
+    "original": "method_23767",
+    "replacement": "getRotation"
+  },
+  {
+    "original": "method_51176",
+    "replacement": "isLiquid"
+  },
+  {
+    "original": "method_26164",
+    "replacement": "isIn"
+  },
+  {
+    "original": "method_23955",
+    "replacement": "getUnitVector"
+  },
+  {
+    "original": "method_7593",
+    "replacement": "onSlotClick"
+  },
+  {
+    "original": "method_6075",
+    "replacement": "stopUsingItem"
+  },
+  {
+    "original": "method_6019",
+    "replacement": "setCurrentHand"
+  },
+  {
+    "original": "method_6122",
+    "replacement": "setStackInHand"
+  },
+  {
+    "original": "method_7972",
+    "replacement": "copy"
+  },
+  {
+    "original": "method_5665",
+    "replacement": "setCustomName"
+  },
+  {
+    "original": "method_5880",
+    "replacement": "setCustomNameVisible"
+  },
+  {
+    "original": "method_5740",
+    "replacement": "hasNoGravity"
+  },
+  {
+    "original": "method_5826",
+    "replacement": "setUuid"
+  },
+  {
+    "original": "method_5648",
+    "replacement": "setInvisible"
+  },
+  {
+    "original": "method_23327",
+    "replacement": "setPos"
+  },
+  {
+    "original": "method_24830",
+    "replacement": "setOnGround"
+  },
+  {
+    "original": "method_5777",
+    "replacement": "isSubmergedIn"
+  },
+  {
+    "original": "method_42454",
+    "replacement": "getFovEffectScale"
+  },
+  {
+    "original": "method_1001",
+    "replacement": "getMin"
+  },
+  {
+    "original": "method_9499",
+    "replacement": "getSlipperiness"
+  },
+  {
+    "original": "method_4758",
+    "replacement": "master"
+  },
+  {
+    "original": "method_7964",
+    "replacement": "getName"
+  },
+  {
+    "original": "method_32118",
+    "replacement": "getX"
+  },
+  {
+    "original": "method_32119",
+    "replacement": "getY"
+  },
+  {
+    "original": "method_26227",
+    "replacement": "getFluidState"
+  },
+  {
+    "original": "method_15767",
+    "replacement": "isIn"
+  },
+  {
+    "original": "method_10262",
+    "replacement": "getSquaredDistance"
+  },
+  {
+    "original": "method_22340",
+    "replacement": "isChunkLoaded"
+  },
+  {
+    "original": "method_31550",
+    "replacement": "isUsingSpyglass"
+  },
+  {
+    "original": "method_7775",
+    "replacement": "getPullTime"
+  },
+  {
+    "original": "method_6123",
+    "replacement": "isUsingRiptide"
+  },
+  {
+    "original": "method_23177",
+    "replacement": "renderItem"
+  },
+  {
+    "original": "method_37908",
+    "replacement": "getWorld"
+  },
+  {
+    "original": "method_1592",
+    "replacement": "scheduleStop"
+  },
+  {
+    "original": "method_25426",
+    "replacement": "init"
+  },
+  {
+    "original": "method_37067",
+    "replacement": "clearChildren"
+  },
+  {
+    "original": "method_47404",
+    "replacement": "setPlaceholder"
+  },
+  {
+    "original": "method_37063",
+    "replacement": "addDrawableChild"
+  },
+  {
+    "original": "method_46430",
+    "replacement": "builder"
+  },
+  {
+    "original": "method_46434",
+    "replacement": "dimensions"
+  },
+  {
+    "original": "method_46431",
+    "replacement": "build"
+  },
+  {
+    "original": "method_1852",
+    "replacement": "setText"
+  },
+  {
+    "original": "method_27534",
+    "replacement": "drawCenteredTextWithShadow"
+  },
+  {
+    "original": "method_27535",
+    "replacement": "drawTextWithShadow"
+  },
+  {
+    "original": "method_25393",
+    "replacement": "tick"
+  },
+  {
+    "original": "method_25442",
+    "replacement": "hasShiftDown"
+  },
+  {
+    "original": "method_44379",
+    "replacement": "enableScissor"
+  },
+  {
+    "original": "method_44380",
+    "replacement": "disableScissor"
+  },
+  {
+    "original": "method_19325",
+    "replacement": "setRotation"
+  },
+  {
+    "original": "method_1882",
+    "replacement": "getText"
+  },
+  {
+    "original": "method_1881",
+    "replacement": "getCursor"
+  },
+  {
+    "original": "method_1887",
+    "replacement": "setSuggestion"
+  },
+  {
+    "original": "method_23920",
+    "replacement": "show"
+  },
+  {
+    "original": "method_40218",
+    "replacement": "getMovementMultiplier"
+  },
+  {
+    "original": "method_10970",
+    "replacement": "getClickEvent"
+  },
+  {
+    "original": "method_10844",
+    "replacement": "getValue"
+  },
+  {
+    "original": "method_18229",
+    "replacement": "getProgress"
+  },
+  {
+    "original": "method_25293",
+    "replacement": "drawTexture"
+  },
+  {
+    "original": "method_51422",
+    "replacement": "setShaderColor"
+  },
+  {
+    "original": "field_4997",
+    "replacement": "RGBA"
+  },
+  {
+    "original": "field_5973",
+    "replacement": "horizontalSpeed"
+  },
+  {
+    "original": "field_6039",
+    "replacement": "prevHorizontalSpeed"
+  },
+  {
+    "original": "field_1697",
+    "replacement": "runDirectory"
+  },
+  {
+    "original": "field_7548",
+    "replacement": "armor"
+  },
+  {
+    "original": "field_3909",
+    "replacement": "pressingBack"
+  },
+  {
+    "original": "field_3908",
+    "replacement": "pressingLeft"
+  },
+  {
+    "original": "field_3906",
+    "replacement": "pressingRight"
+  },
+  {
+    "original": "field_1474",
+    "replacement": "depthAttachment"
+  },
+  {
+    "original": "field_1342",
+    "replacement": "y"
+  },
+  {
+    "original": "field_1343",
+    "replacement": "x"
+  },
+  {
+    "original": "field_41172",
+    "replacement": "SOUND_EVENT"
+  },
+  {
+    "original": "field_3932",
+    "replacement": "renderYaw"
+  },
+  {
+    "original": "field_3916",
+    "replacement": "renderPitch"
+  },
+  {
+    "original": "field_6259",
+    "replacement": "prevHeadYaw"
+  },
+  {
+    "original": "field_6241",
+    "replacement": "headYaw"
+  },
+  {
+    "original": "field_6220",
+    "replacement": "prevBodyYaw"
+  },
+  {
+    "original": "field_6283",
+    "replacement": "bodyYaw"
+  },
+  {
+    "original": "field_11631",
+    "replacement": "OPEN"
+  },
+  {
+    "original": "field_8831",
+    "replacement": "DIRT"
+  },
+  {
+    "original": "field_8810",
+    "replacement": "TORCH"
+  },
+  {
+    "original": "field_3919",
+    "replacement": "lastSprinting"
+  },
+  {
+    "original": "field_7513",
+    "replacement": "fishHook"
+  },
+  {
+    "original": "field_7034",
+    "replacement": "endCrystalAge"
+  },
+  {
+    "original": "field_5960",
+    "replacement": "noClip"
+  },
+  {
+    "original": "field_40715",
+    "replacement": "NEGATIVE_Y"
+  },
+  {
+    "original": "field_22793",
+    "replacement": "textRenderer"
+  },
+  {
+    "original": "field_22785",
+    "replacement": "title"
+  },
+  {
+    "original": "field_22763",
+    "replacement": "active"
+  },
+  {
+    "original": "field_21599",
+    "replacement": "textField"
+  },
+  {
+    "original": "field_21607",
+    "replacement": "messages"
+  },
+  {
+    "original": "field_21610",
+    "replacement": "parse"
+  },
+  {
+    "original": "field_21611",
+    "replacement": "pendingSuggestions"
+  },
+  {
+    "original": "field_21612",
+    "replacement": "window"
+  },
+  {
+    "original": "field_21614",
+    "replacement": "completingSuggestions"
+  },
+  {
+    "original": "field_2451",
+    "replacement": "ticksSinceDeath"
+  },
+  {
+    "original": "field_21003",
+    "replacement": "core"
+  },
+  {
+    "original": "field_21004",
+    "replacement": "frame"
+  },
+  {
+    "original": "field_4015",
+    "replacement": "client"
+  },
+  {
+    "original": "field_2792",
+    "replacement": "backgroundWidth"
+  },
+  {
+    "original": "field_2779",
+    "replacement": "backgroundHeight"
+  },
+  {
+    "original": "field_2035",
+    "replacement": "client"
+  },
+  {
+    "original": "method_7602",
+    "replacement": "getStacks"
+  },
+  {
+    "original": "field_17767",
+    "replacement": "reload"
+  },
+  {
+    "original": "field_17770",
+    "replacement": "progress"
+  },
+  {
+    "original": "class_9304",
+    "replacement": "ItemEnchantmentsComponent"
+  },
+  {
+    "original": "import net.minecraft.ItemEnchantmentsComponent;",
+    "replacement": "import net.minecraft.component.type.ItemEnchantmentsComponent;"
+  },
+  {
+    "original": "class_2383",
+    "replacement": "HorizontalFacingBlock"
+  },
+  {
+    "original": "field_4317",
+    "replacement": "GUI"
+  },
+  {
+    "original": "method_23178",
+    "replacement": "renderItem"
+  },
+  {
+    "original": "method_5476",
+    "replacement": "getDisplayName"
+  },
+  {
+    "original": "field_21444",
+    "replacement": "DEFAULT_UV"
+  },
+  {
+    "original": "import net.minecraft.HorizontalFacingBlock;",
+    "replacement": "import net.minecraft.block.HorizontalFacingBlock;"
+  },
+  {
+    "original": "class_7177",
+    "replacement": "DoubleSliderCallbacks"
+  },
+  {
+    "original": "class_2604",
+    "replacement": "EntitySpawnS2CPacket"
+  },
+  {
+    "original": "import net.minecraft.EntitySpawnS2CPacket;",
+    "replacement": "import net.minecraft.network.packet.s2c.play.EntitySpawnS2CPacket;"
+  },
+  {
+    "original": "class_1810",
+    "replacement": "PickaxeItem"
+  },
+  {
+    "original": "import net.minecraft.PickaxeItem;",
+    "replacement": "import net.minecraft.item.PickaxeItem;"
+  },
+  {
+    "original": "class_2797",
+    "replacement": "ChatMessageC2SPacket"
+  },
+  {
+    "original": "import net.minecraft.ChatMessageC2SPacket;",
+    "replacement": "import net.minecraft.network.packet.c2s.play.ChatMessageC2SPacket;"
+  },
+  {
+    "original": "class_1703",
+    "replacement": "ScreenHandler"
+  },
+  {
+    "original": "import net.minecraft.ScreenHandler;",
+    "replacement": "import net.minecraft.screen.ScreenHandler;"
+  },
+  {
+    "original": "class_1836",
+    "replacement": "TooltipType"
+  },
+  {
+    "original": "import net.minecraft.TooltipType;",
+    "replacement": "import net.minecraft.item.tooltip.TooltipType;"
+  },
+  {
+    "original": "class_2388",
+    "replacement": "BlockStateParticleEffect"
+  },
+  {
+    "original": "import net.minecraft.BlockStateParticleEffect;",
+    "replacement": "import net.minecraft.particle.BlockStateParticleEffect;"
+  },
+  {
+    "original": "class_2390",
+    "replacement": "DustParticleEffect"
+  },
+  {
+    "original": "import net.minecraft.DustParticleEffect;",
+    "replacement": "import net.minecraft.particle.DustParticleEffect;"
+  },
+  {
+    "original": "class_2669",
+    "replacement": "PistonBlockEntity"
+  },
+  {
+    "original": "import net.minecraft.PistonBlockEntity;",
+    "replacement": "import net.minecraft.block.entity.PistonBlockEntity;"
+  },
+  {
+    "original": "class_2560",
+    "replacement": "CobwebBlock"
+  },
+  {
+    "original": "import net.minecraft.CobwebBlock;",
+    "replacement": "import net.minecraft.block.CobwebBlock;"
+  },
+  {
+    "original": "class_1847",
+    "replacement": "Potions"
+  },
+  {
+    "original": "import net.minecraft.Potions;",
+    "replacement": "import net.minecraft.potion.Potions;"
+  },
+  {
+    "original": "class_2868",
+    "replacement": "UpdateSelectedSlotC2SPacket"
+  },
+  {
+    "original": "import net.minecraft.UpdateSelectedSlotC2SPacket;",
+    "replacement": "import net.minecraft.network.packet.c2s.play.UpdateSelectedSlotC2SPacket;"
+  },
+  {
+    "original": "class_9304",
+    "replacement": "ItemEnchantmentsComponent"
+  },
+  {
+    "original": "import net.minecraft.ItemEnchantmentsComponent;",
+    "replacement": "import net.minecraft.component.type.ItemEnchantmentsComponent;"
+  },
+  {
+    "original": "method_5560",
+    "replacement": "getName"
+  },
+  {
+    "original": "method_5556",
+    "replacement": "getColor"
+  },
+  {
+    "original": "method_7848",
+    "replacement": "getName"
+  },
+  {
+    "original": "method_11169",
+    "replacement": "getEntityType"
+  },
+  {
+    "original": "method_7353",
+    "replacement": "sendMessage"
+  },
+  {
+    "original": "method_7876",
+    "replacement": "getTranslationKey"
+  },
+  {
+    "original": "method_45730",
+    "replacement": "sendChatCommand"
+  },
+  {
+    "original": "method_7611",
+    "replacement": "getSlot"
+  },
+  {
+    "original": "method_7950",
+    "replacement": "getTooltip"
+  },
+  {
+    "original": "method_10866",
+    "replacement": "getStyle"
+  },
+  {
+    "original": "method_10095",
+    "replacement": "north"
+  },
+  {
+    "original": "method_10072",
+    "replacement": "south"
+  },
+  {
+    "original": "method_10078",
+    "replacement": "east"
+  },
+  {
+    "original": "method_10067",
+    "replacement": "west"
+  },
+  {
+    "original": "method_7711",
+    "replacement": "getBlock"
+  },
+  {
+    "original": "method_5927",
+    "replacement": "getEntitySlotId"
+  },
+  {
+    "original": "method_7685",
+    "replacement": "getSlotType"
+  },
+  {
+    "original": "method_6128",
+    "replacement": "isFallFlying"
+  },
+  {
+    "original": "method_5681",
+    "replacement": "isSwimming"
+  },
+  {
+    "original": "method_7248",
+    "replacement": "setFlySpeed"
+  },
+  {
+    "original": "method_1027",
+    "replacement": "lengthSquared"
+  },
+  {
+    "original": "method_26234",
+    "replacement": "isFullCube"
+  },
+  {
+    "original": "method_31709",
+    "replacement": "hasBlockEntity"
+  },
+  {
+    "original": "method_10148",
+    "replacement": "getOffsetX"
+  },
+  {
+    "original": "method_10164",
+    "replacement": "getOffsetY"
+  },
+  {
+    "original": "method_10165",
+    "replacement": "getOffsetZ"
+  },
+  {
+    "original": "method_1030",
+    "replacement": "fromPolar"
+  },
+  {
+    "original": "method_5838",
+    "replacement": "setId"
+  },
+  {
+    "original": "method_5719",
+    "replacement": "copyPositionAndRotation"
+  },
+  {
+    "original": "method_6033",
+    "replacement": "setHealth"
+  },
+  {
+    "original": "method_6073",
+    "replacement": "setAbsorptionAmount"
+  },
+  {
+    "original": "method_5847",
+    "replacement": "setHeadYaw"
+  },
+  {
+    "original": "method_5791",
+    "replacement": "getHeadYaw"
+  },
+  {
+    "original": "method_5636",
+    "replacement": "setBodyYaw"
+  },
+  {
+    "original": "method_43078",
+    "replacement": "getBodyYaw"
+  },
+  {
+    "original": "method_5684",
+    "replacement": "setInvulnerable"
+  },
+  {
+    "original": "method_53875",
+    "replacement": "addEntity"
+  },
+  {
+    "original": "method_33574",
+    "replacement": "setPosition"
+  },
+  {
+    "original": "method_26212",
+    "replacement": "isSolidBlock"
+  },
+  {
+    "original": "method_1033",
+    "replacement": "length"
+  },
+  {
+    "original": "method_23323",
+    "replacement": "getBodyY"
+  },
+  {
+    "original": "method_53526",
+    "replacement": "getDebugHud"
+  },
+  {
+    "original": "method_53536",
+    "replacement": "shouldShowDebugHud"
+  },
+  {
+    "original": "method_10097",
+    "replacement": "iterate"
+  },
+  {
+    "original": "method_15761",
+    "replacement": "getLevel"
+  },
+  {
+    "original": "method_23753",
+    "replacement": "getBiome"
+  },
+  {
+    "original": "method_40230",
+    "replacement": "getKey"
+  },
+  {
+    "original": "method_29177",
+    "replacement": "getValue"
+  },
+  {
+    "original": "method_12832",
+    "replacement": "getPath"
+  },
+  {
+    "original": "method_23854",
+    "replacement": "toShortString"
+  },
+  {
+    "original": "method_995",
+    "replacement": "getAverageSideLength"
+  },
+  {
+    "original": "method_1003",
+    "replacement": "intersects"
+  },
+  {
+    "original": "method_5732",
+    "replacement": "isAttackable"
+  },
+  {
+    "original": "method_17779",
+    "replacement": "withSide"
+  },
+  {
+    "original": "method_10166",
+    "replacement": "getAxis"
+  },
+  {
+    "original": "method_10178",
+    "replacement": "isVertical"
+  },
+  {
+    "original": "method_1081",
+    "replacement": "cuboid"
+  },
+  {
+    "original": "method_1104",
+    "replacement": "forEachEdge"
+  },
+  {
+    "original": "method_1028",
+    "replacement": "squaredDistanceTo"
+  },
+  {
+    "original": "method_22940",
+    "replacement": "getBufferBuilders"
+  },
+  {
+    "original": "method_23000",
+    "replacement": "getEntityVertexConsumers"
+  },
+  {
+    "original": "method_23093",
+    "replacement": "isVisible"
+  },
+  {
+    "original": "method_51431",
+    "replacement": "drawItemInSlot"
+  },
+  {
+    "original": "method_5663",
+    "replacement": "getRotationVecClient"
+  },
+  {
+    "original": "field_51353",
+    "replacement": "DEFAULT"
+  },
+  {
+    "original": "field_41070",
+    "replacement": "BASIC"
+  },
+  {
+    "original": "field_7478",
+    "replacement": "allowFlying"
+  },
+  {
+    "original": "field_5976",
+    "replacement": "horizontalCollision"
+  },
+  {
+    "original": "field_6252",
+    "replacement": "handSwinging"
+  },
+  {
+    "original": "field_8503",
+    "replacement": "CREEPER_SPAWN_EGG"
+  },
+  {
+    "original": "field_8626",
+    "replacement": "TNT"
+  },
+  {
+    "original": "field_8187",
+    "replacement": "LAVA_BUCKET"
+  },
+  {
+    "original": "field_33994",
+    "replacement": "SEE_THROUGH"
+  },
+  {
+    "original": "field_6250",
+    "replacement": "forwardSpeed"
+  },
+  {
+    "original": "class_6415",
+    "replacement": "TextLayerType"
+  },
+  {
+    "original": "method_10093",
+    "replacement": "offset"
+  },
+  {
+    "original": "field_6212",
+    "replacement": "sidewaysSpeed"
+  },
+  {
+    "original": "field_37875",
+    "replacement": "INSTANCE"
+  },
+  {
+    "original": "method_11010",
+    "replacement": "getCachedState"
+  },
+  {
+    "original": "method_28498",
+    "replacement": "contains"
+  },
+  {
+    "original": "method_9758",
+    "replacement": "getFacing"
+  },
+  {
+    "original": "method_991",
+    "replacement": "union"
+  },
+  {
+    "original": "method_10153",
+    "replacement": "getOpposite"
+  },
+  {
+    "original": "method_1023",
+    "replacement": "subtract"
+  },
+  {
+    "original": "method_5649",
+    "replacement": "squaredDistanceTo"
+  },
+  {
+    "original": "method_34427",
+    "replacement": "draw"
+  },
+  {
+    "original": "method_25440",
+    "replacement": "getTitle"
+  },
+  {
+    "original": "method_8510",
+    "replacement": "getTime"
+  },
+  {
+    "original": "method_22813",
+    "replacement": "bindTexture"
+  },
+  {
+    "original": "method_51432",
+    "replacement": "drawItemInSlot"
+  },
+  {
+    "original": "method_51439",
+    "replacement": "drawText"
+  },
+  {
+    "original": "method_5783",
+    "replacement": "playSound"
+  },
+  {
+    "original": "method_47600",
+    "replacement": "getRenderTime"
+  },
+  {
+    "original": "method_2880",
+    "replacement": "getPlayerList"
+  },
+  {
+    "original": "method_9265",
+    "replacement": "suggestMatching"
+  },
+  {
+    "original": "method_10230",
+    "replacement": "register"
+  },
+  {
+    "original": "method_8406",
+    "replacement": "addParticle"
+  },
+  {
+    "original": "method_3056",
+    "replacement": "addParticle"
+  },
+  {
+    "original": "method_3083",
+    "replacement": "setAlpha"
+  },
+  {
+    "original": "method_43048",
+    "replacement": "nextInt"
+  },
+  {
+    "original": "method_3093",
+    "replacement": "setColor"
+  },
+  {
+    "original": "method_3092",
+    "replacement": "setTargetColor"
+  },
+  {
+    "original": "method_18142",
+    "replacement": "setSpriteForAge"
+  },
+  {
+    "original": "method_3069",
+    "replacement": "move"
+  },
+  {
+    "original": "method_3067",
+    "replacement": "setBoundingBox"
+  },
+  {
+    "original": "method_3064",
+    "replacement": "getBoundingBox"
+  },
+  {
+    "original": "method_3072",
+    "replacement": "repositionFromBoundingBox"
+  },
+  {
+    "original": "method_23625",
+    "replacement": "packUv"
+  },
+  {
+    "original": "method_23210",
+    "replacement": "getU"
+  },
+  {
+    "original": "method_23212",
+    "replacement": "getV"
+  },
+  {
+    "original": "method_35590",
+    "replacement": "lerp"
+  },
+  {
+    "original": "method_18470",
+    "replacement": "getPlayerByUuid"
+  },
+  {
+    "original": "method_31034",
+    "replacement": "isFirstPerson"
+  },
+  {
+    "original": "method_1478",
+    "replacement": "getResourceManager"
+  },
+  {
+    "original": "method_14486",
+    "replacement": "getResource"
+  },
+  {
+    "original": "method_5751",
+    "replacement": "getStandingEyeHeight"
+  },
+  {
+    "original": "method_48781",
+    "replacement": "lerp"
+  },
+  {
+    "original": "method_6068",
+    "replacement": "getMainArm"
+  },
+  {
+    "original": "method_5928",
+    "replacement": "getOpposite"
+  },
+  {
+    "original": "method_3233",
+    "replacement": "renderItem"
+  },
+  {
+    "original": "method_6014",
+    "replacement": "getItemUseTimeLeft"
+  },
+  {
+    "original": "field_10770",
+    "replacement": "CHEST_TYPE"
+  },
+  {
+    "original": "field_9967",
+    "replacement": "PART"
+  },
+  {
+    "original": "field_11177",
+    "replacement": "FACING"
+  },
+  {
+    "original": "field_16237",
+    "replacement": "UNKNOWN_KEY"
+  },
+  {
+    "original": "field_6012",
+    "replacement": "age"
+  },
+  {
+    "original": "field_41180",
+    "replacement": "PARTICLE_TYPE"
+  },
+  {
+    "original": "field_3852",
+    "replacement": "velocityX"
+  },
+  {
+    "original": "field_3869",
+    "replacement": "velocityY"
+  },
+  {
+    "original": "field_3850",
+    "replacement": "velocityZ"
+  },
+  {
+    "original": "field_17867",
+    "replacement": "scale"
+  },
+  {
+    "original": "field_3847",
+    "replacement": "maxAge"
+  },
+  {
+    "original": "class_2244",
+    "replacement": "BedBlock"
+  },
+  {
+    "original": "import net.minecraft.BedBlock;",
+    "replacement": "import net.minecraft.block.BedBlock;"
+  },
+  {
+    "original": "class_2742",
+    "replacement": "BedPart"
+  },
+  {
+    "original": "import net.minecraft.BedPart;",
+    "replacement": "import net.minecraft.block.enums.BedPart;"
+  },
+  {
+    "original": "class_2745",
+    "replacement": "ChestType"
+  },
+  {
+    "original": "import net.minecraft.ChestType;",
+    "replacement": "import net.minecraft.block.enums.ChestType;"
+  },
+  {
+    "original": "class_2172",
+    "replacement": "CommandSource"
+  },
+  {
+    "original": "import net.minecraft.CommandSource;",
+    "replacement": "import net.minecraft.command.CommandSource;"
+  },
+  {
+    "original": "class_7157",
+    "replacement": "CommandRegistryAccess"
+  },
+  {
+    "original": "import net.minecraft.CommandRegistryAccess;",
+    "replacement": "import net.minecraft.command.CommandRegistryAccess;"
+  },
+  {
+    "original": "class_2396",
+    "replacement": "ParticleType"
+  },
+  {
+    "original": "import net.minecraft.ParticleType;",
+    "replacement": "import net.minecraft.particle.ParticleType;"
+  },
+  {
+    "original": "class_2378",
+    "replacement": "Registry"
+  },
+  {
+    "original": "import net.minecraft.Registry;",
+    "replacement": "import net.minecraft.registry.Registry;"
+  },
+  {
+    "original": "class_2400",
+    "replacement": "DefaultParticleType"
+  },
+  {
+    "original": "import net.minecraft.DefaultParticleType;",
+    "replacement": "import net.minecraft.particle.DefaultParticleType;"
+  },
+  {
+    "original": "class_1684",
+    "replacement": "EnderPearlEntity"
+  },
+  {
+    "original": "import net.minecraft.EnderPearlEntity;",
+    "replacement": "import net.minecraft.entity.projectile.thrown.EnderPearlEntity;"
+  },
+  {
+    "original": "class_3414",
+    "replacement": "SoundEvent"
+  },
+  {
+    "original": "import net.minecraft.SoundEvent;",
+    "replacement": "import net.minecraft.sound.SoundEvent;"
+  },
+  {
+    "original": "class_4002",
+    "replacement": "SpriteProvider"
+  },
+  {
+    "original": "import net.minecraft.SpriteProvider;",
+    "replacement": "import net.minecraft.client.particle.SpriteProvider;"
+  },
+  {
+    "original": "class_707",
+    "replacement": "ParticleFactory"
+  },
+  {
+    "original": "import net.minecraft.ParticleFactory;",
+    "replacement": "import net.minecraft.client.particle.ParticleFactory;"
+  },
+  {
+    "original": "class_708",
+    "replacement": "AnimatedParticle"
+  },
+  {
+    "original": "import net.minecraft.AnimatedParticle;",
+    "replacement": "import net.minecraft.client.particle.AnimatedParticle;"
+  },
+  {
+    "original": "class_4608",
+    "replacement": "OverlayTexture"
+  },
+  {
+    "original": "import net.minecraft.OverlayTexture;",
+    "replacement": "import net.minecraft.client.render.OverlayTexture;"
+  },
+  {
+    "original": "class_1306",
+    "replacement": "Arm"
+  },
+  {
+    "original": "import net.minecraft.Arm;",
+    "replacement": "import net.minecraft.util.Arm;"
+  },
+  {
+    "original": "class_811",
+    "replacement": "ModelTransformationMode"
+  },
+  {
+    "original": "import net.minecraft.ModelTransformationMode;",
+    "replacement": "import net.minecraft.client.render.model.json.ModelTransformationMode;"
+  },
+  {
+    "original": "class_897",
+    "replacement": "EntityRenderer"
+  },
+  {
+    "original": "import net.minecraft.EntityRenderer;",
+    "replacement": "import net.minecraft.client.render.entity.EntityRenderer;"
+  },
+  {
+    "original": "class_5250",
+    "replacement": "MutableText"
+  },
+  {
+    "original": "import net.minecraft.MutableText;",
+    "replacement": "import net.minecraft.text.MutableText;"
+  },
+  {
+    "original": "class_5251",
+    "replacement": "TextColor"
+  },
+  {
+    "original": "import net.minecraft.TextColor;",
+    "replacement": "import net.minecraft.text.TextColor;"
+  },
+  {
+    "original": "class_270",
+    "replacement": "AbstractTeam"
+  },
+  {
+    "original": "import net.minecraft.AbstractTeam;",
+    "replacement": "import net.minecraft.scoreboard.AbstractTeam;"
+  },
+  {
+    "original": "class_5617",
+    "replacement": "EntityRendererFactory"
+  },
+  {
+    "original": "import net.minecraft.EntityRendererFactory;",
+    "replacement": "import net.minecraft.client.render.entity.EntityRendererFactory;"
+  },
+  {
+    "original": "class_355",
+    "replacement": "PlayerListHud"
+  },
+  {
+    "original": "import net.minecraft.PlayerListHud;",
+    "replacement": "import net.minecraft.client.gui.hud.PlayerListHud;"
+  },
+  {
+    "original": "class_4185",
+    "replacement": "ButtonWidget"
+  },
+  {
+    "original": "import net.minecraft.ButtonWidget;",
+    "replacement": "import net.minecraft.client.gui.widget.ButtonWidget;"
+  },
+  {
+    "original": "class_4264",
+    "replacement": "PressableWidget"
+  },
+  {
+    "original": "import net.minecraft.PressableWidget;",
+    "replacement": "import net.minecraft.client.gui.widget.PressableWidget;"
+  },
+  {
+    "original": "field_3840",
+    "replacement": "random"
+  },
+  {
+    "original": "field_6213",
+    "replacement": "deathTime"
+  },
+  {
+    "original": "field_3901",
+    "replacement": "playerListEntry"
+  },
+  {
+    "original": "field_4676",
+    "replacement": "dispatcher"
+  },
+  {
+    "original": "method_7935",
+    "replacement": "getMaxUseTime"
+  },
+  {
+    "original": "method_15379",
+    "replacement": "abs"
+  },
+  {
+    "original": "method_10852",
+    "replacement": "append"
+  },
+  {
+    "original": "method_27694",
+    "replacement": "styled"
+  },
+  {
+    "original": "method_27703",
+    "replacement": "withColor"
+  },
+  {
+    "original": "method_27717",
+    "replacement": "fromRgb"
+  },
+  {
+    "original": "method_23168",
+    "replacement": "getSquaredDistanceToCamera"
+  },
+  {
+    "original": "method_21751",
+    "replacement": "isSneaky"
+  },
+  {
+    "original": "method_51152",
+    "replacement": "getNameLabelHeight"
+  },
+  {
+    "original": "method_24197",
+    "replacement": "getRotation"
+  },
+  {
+    "original": "method_19343",
+    "replacement": "getTextBackgroundOpacity"
+  },
+  {
+    "original": "method_27525",
+    "replacement": "getWidth"
+  },
+  {
+    "original": "method_30882",
+    "replacement": "draw"
+  },
+  {
+    "original": "method_5756",
+    "replacement": "isInvisibleTo"
+  },
+  {
+    "original": "method_5781",
+    "replacement": "getScoreboardTeam"
+  },
+  {
+    "original": "method_1201",
+    "replacement": "getNameTagVisibilityRule"
+  },
+  {
+    "original": "method_1206",
+    "replacement": "isEqual"
+  },
+  {
+    "original": "method_1199",
+    "replacement": "shouldShowFriendlyInvisibles"
+  },
+  {
+    "original": "method_1498",
+    "replacement": "isHudEnabled"
+  },
+  {
+    "original": "method_5782",
+    "replacement": "hasPassengers"
+  },
+  {
+    "original": "method_10855",
+    "replacement": "getSiblings"
+  },
+  {
+    "original": "method_27661",
+    "replacement": "copy"
+  },
+  {
+    "original": "method_27692",
+    "replacement": "formatted"
+  },
+  {
+    "original": "method_49601",
+    "replacement": "drawBorder"
+  },
+  {
+    "original": "method_25369",
+    "replacement": "getMessage"
+  },
+  {
+    "original": "method_47908",
+    "replacement": "of"
+  },
+  {
+    "original": "method_43902",
+    "replacement": "of"
+  },
+  {
+    "original": "class_7591",
+    "replacement": "MessageIndicator"
+  },
+  {
+    "original": "import net.minecraft.MessageIndicator;",
+    "replacement": "import net.minecraft.client.gui.hud.MessageIndicator;"
+  },
+  {
+    "original": "class_2602",
+    "replacement": "ClientPlayPacketListener"
+  },
+  {
+    "original": "import net.minecraft.ClientPlayPacketListener;",
+    "replacement": "import net.minecraft.network.listener.ClientPlayPacketListener;"
+  },
+  {
+    "original": "class_8111",
+    "replacement": "DamageTypes"
+  },
+  {
+    "original": "import net.minecraft.DamageTypes;",
+    "replacement": "import net.minecraft.entity.damage.DamageTypes;"
+  },
+  {
+    "original": "class_1839",
+    "replacement": "UseAction"
+  },
+  {
+    "original": "import net.minecraft.UseAction;",
+    "replacement": "import net.minecraft.util.UseAction;"
+  },
+  {
+    "original": "class_2831",
+    "replacement": "LookAndOnGround"
+  },
+  {
+    "original": "field_8705",
+    "replacement": "WATER_BUCKET"
+  },
+  {
+    "original": "class_2390",
+    "replacement": "DustParticleEffect"
+  },
+  {
+    "original": "import net.minecraft.DustParticleEffect;",
+    "replacement": "import net.minecraft.particle.DustParticleEffect;"
+  },
+  {
+    "original": "field_11217",
+    "replacement": "BLOCK"
+  },
+  {
+    "original": "field_10002",
+    "replacement": "REDSTONE_BLOCK"
+  },
+  {
+    "original": "field_11205",
+    "replacement": "CRIT"
+  },
+  {
+    "original": "field_49814",
+    "replacement": "MACE"
+  },
+  {
+    "original": "field_8550",
+    "replacement": "BUCKET"
+  },
+  {
+    "original": "field_10382",
+    "replacement": "WATER"
+  },
+  {
+    "original": "field_10164",
+    "replacement": "LAVA"
+  },
+  {
+    "original": "method_10074",
+    "replacement": "down"
+  },
+  {
+    "original": "field_11214",
+    "replacement": "PORTAL"
+  },
+  {
+    "original": "field_6131",
+    "replacement": "ARMOR_STAND"
+  },
+  {
+    "original": "field_6126",
+    "replacement": "CHEST_MINECART"
+  },
+  {
+    "original": "field_8639",
+    "replacement": "FIREWORK_ROCKET"
+  },
+  {
+    "original": "field_8947",
+    "replacement": "CROSSBOW"
+  },
+  {
+    "original": "field_8950",
+    "replacement": "EAT"
+  },
+  {
+    "original": "field_8951",
+    "replacement": "SPEAR"
+  },
+  {
+    "original": "field_8953",
+    "replacement": "BOW"
+  },
+  {
+    "original": "field_8946",
+    "replacement": "DRINK"
+  },
+  {
+    "original": "field_8949",
+    "replacement": "BLOCK"
+  },
+  {
+    "original": "field_49098",
+    "replacement": "WIND_CHARGE"
+  },
+  {
+    "original": "field_10171",
+    "replacement": "GLOWSTONE"
+  },
+  {
+    "original": "field_6174",
+    "replacement": "CHEST"
+  },
+  {
+    "original": "class_9635",
+    "replacement": "TooltipContext"
+  },
+  {
+    "original": "comp_945",
+    "replacement": "chatMessage"
+  },
+  {
+    "original": "field_26664",
+    "replacement": "FIRST_PERSON"
+  },
+  {
+    "original": "field_10422",
+    "replacement": "BUBBLE_COLUMN"
+  },
+  {
+    "original": "class_2830",
+    "replacement": "FULL"
+  },
+  {
+    "original": "field_28479",
+    "replacement": "GLOW"
+  },
+  {
+    "original": "method_23323",
+    "replacement": "getBodyY"
+  },
+  {
+    "original": "field_50158",
+    "replacement": "BREACH"
+  },
+  {
+    "original": "field_50159",
+    "replacement": "WIND_BURST"
+  },
+  {
+    "original": "field_8980",
+    "replacement": "STRONG_HEALING"
+  },
+  {
+    "original": "field_8963",
+    "replacement": "HEALING"
+  },
+  {
+    "original": "class_5820",
+    "replacement": "CheckedRandom"
+  },
+  {
+    "original": "import net.minecraft.CheckedRandom;",
+    "replacement": "import net.minecraft.util.math.random.CheckedRandom;"
+  },
+  {
+    "original": "class_9362",
+    "replacement": "MaceItem"
+  },
+  {
+    "original": "import net.minecraft.MaceItem;",
+    "replacement": "import net.minecraft.item.MaceItem;"
+  },
+  {
+    "original": "class_2199",
+    "replacement": "AnvilBlock"
+  },
+  {
+    "original": "import net.minecraft.AnvilBlock;",
+    "replacement": "import net.minecraft.block.AnvilBlock;"
+  },
+  {
+    "original": "class_2269",
+    "replacement": "ButtonBlock"
+  },
+  {
+    "original": "import net.minecraft.ButtonBlock;",
+    "replacement": "import net.minecraft.block.ButtonBlock;"
+  },
+  {
+    "original": "class_2281",
+    "replacement": "ChestBlock"
+  },
+  {
+    "original": "import net.minecraft.ChestBlock;",
+    "replacement": "import net.minecraft.block.ChestBlock;"
+  },
+  {
+    "original": "class_2304",
+    "replacement": "CraftingTableBlock"
+  },
+  {
+    "original": "import net.minecraft.CraftingTableBlock;",
+    "replacement": "import net.minecraft.block.CraftingTableBlock;"
+  },
+  {
+    "original": "class_2323",
+    "replacement": "DoorBlock"
+  },
+  {
+    "original": "import net.minecraft.DoorBlock;",
+    "replacement": "import net.minecraft.block.DoorBlock;"
+  },
+  {
+    "original": "class_2331",
+    "replacement": "EnchantingTableBlock"
+  },
+  {
+    "original": "import net.minecraft.EnchantingTableBlock;",
+    "replacement": "import net.minecraft.block.EnchantingTableBlock;"
+  },
+  {
+    "original": "class_2336",
+    "replacement": "EnderChestBlock"
+  },
+  {
+    "original": "import net.minecraft.EnderChestBlock;",
+    "replacement": "import net.minecraft.block.EnderChestBlock;"
+  },
+  {
+    "original": "class_2349",
+    "replacement": "FenceGateBlock"
+  },
+  {
+    "original": "import net.minecraft.FenceGateBlock;",
+    "replacement": "import net.minecraft.block.FenceGateBlock;"
+  },
+  {
+    "original": "class_2387",
+    "replacement": "JukeboxBlock"
+  },
+  {
+    "original": "import net.minecraft.JukeboxBlock;",
+    "replacement": "import net.minecraft.block.JukeboxBlock;"
+  },
+  {
+    "original": "class_2401",
+    "replacement": "LeverBlock"
+  },
+  {
+    "original": "import net.minecraft.LeverBlock;",
+    "replacement": "import net.minecraft.block.LeverBlock;"
+  },
+  {
+    "original": "class_2428",
+    "replacement": "NoteBlock"
+  },
+  {
+    "original": "import net.minecraft.NoteBlock;",
+    "replacement": "import net.minecraft.block.NoteBlock;"
+  },
+  {
+    "original": "class_2496",
+    "replacement": "SpawnerBlock"
+  },
+  {
+    "original": "import net.minecraft.SpawnerBlock;",
+    "replacement": "import net.minecraft.block.SpawnerBlock;"
+  },
+  {
+    "original": "class_2508",
+    "replacement": "SignBlock"
+  },
+  {
+    "original": "import net.minecraft.SignBlock;",
+    "replacement": "import net.minecraft.block.SignBlock;"
+  },
+  {
+    "original": "class_2533",
+    "replacement": "TrapdoorBlock"
+  },
+  {
+    "original": "import net.minecraft.TrapdoorBlock;",
+    "replacement": "import net.minecraft.block.TrapdoorBlock;"
+  },
+  {
+    "original": "class_3708",
+    "replacement": "BarrelBlock"
+  },
+  {
+    "original": "import net.minecraft.BarrelBlock;",
+    "replacement": "import net.minecraft.block.BarrelBlock;"
+  },
+  {
+    "original": "class_3713",
+    "replacement": "GrindstoneBlock"
+  },
+  {
+    "original": "import net.minecraft.GrindstoneBlock;",
+    "replacement": "import net.minecraft.block.GrindstoneBlock;"
+  },
+  {
+    "original": "class_3718",
+    "replacement": "StonecutterBlock"
+  },
+  {
+    "original": "import net.minecraft.StonecutterBlock;",
+    "replacement": "import net.minecraft.block.StonecutterBlock;"
+  },
+  {
+    "original": "class_3830",
+    "replacement": "SweetBerryBushBlock"
+  },
+  {
+    "original": "import net.minecraft.SweetBerryBushBlock;",
+    "replacement": "import net.minecraft.block.SweetBerryBushBlock;"
+  },
+  {
+    "original": "class_3865",
+    "replacement": "FurnaceBlock"
+  },
+  {
+    "original": "import net.minecraft.FurnaceBlock;",
+    "replacement": "import net.minecraft.block.FurnaceBlock;"
+  },
+  {
+    "original": "class_2394",
+    "replacement": "ParticleEffect"
+  },
+  {
+    "original": "import net.minecraft.ParticleEffect;",
+    "replacement": "import net.minecraft.particle.ParticleEffect;"
+  },
+  {
+    "original": "class_2848",
+    "replacement": "ClientCommandC2SPacket"
+  },
+  {
+    "original": "import net.minecraft.ClientCommandC2SPacket;",
+    "replacement": "import net.minecraft.network.packet.c2s.play.ClientCommandC2SPacket;"
+  },
+  {
+    "original": "class_3103",
+    "replacement": "DungeonFeature"
+  },
+  {
+    "original": "import net.minecraft.DungeonFeature;",
+    "replacement": "import net.minecraft.world.gen.feature.DungeonFeature;"
+  },
+  {
+    "original": "class_3104",
+    "replacement": "SaveAllCommand"
+  },
+  {
+    "original": "import net.minecraft.SaveAllCommand;",
+    "replacement": "import net.minecraft.server.dedicated.command.SaveAllCommand;"
+  },
+  {
+    "original": "class_6342",
+    "replacement": "TrapezoidHeightProvider"
+  },
+  {
+    "original": "import net.minecraft.TrapezoidHeightProvider;",
+    "replacement": "import net.minecraft.world.gen.heightprovider.TrapezoidHeightProvider;"
+  },
+  {
+    "original": "class_476",
+    "replacement": "GenericContainerScreen"
+  },
+  {
+    "original": "import net.minecraft.GenericContainerScreen;",
+    "replacement": "import net.minecraft.client.gui.screen.ingame.GenericContainerScreen;"
+  },
+  {
+    "original": "class_2886",
+    "replacement": "PlayerInteractItemC2SPacket"
+  },
+  {
+    "original": "import net.minecraft.PlayerInteractItemC2SPacket;",
+    "replacement": "import net.minecraft.network.packet.c2s.play.PlayerInteractItemC2SPacket;"
+  },
+  {
+    "original": "class_3612",
+    "replacement": "Fluids"
+  },
+  {
+    "original": "import net.minecraft.Fluids;",
+    "replacement": "import net.minecraft.fluid.Fluids;"
+  },
+  {
+    "original": "class_1707",
+    "replacement": "GenericContainerScreenHandler"
+  },
+  {
+    "original": "import net.minecraft.GenericContainerScreenHandler;",
+    "replacement": "import net.minecraft.screen.GenericContainerScreenHandler;"
+  },
+  {
+    "original": "class_1766",
+    "replacement": "MiningToolItem"
+  },
+  {
+    "original": "import net.minecraft.MiningToolItem;",
+    "replacement": "import net.minecraft.item.MiningToolItem;"
+  },
+  {
+    "original": "class_1812",
+    "replacement": "PotionItem"
+  },
+  {
+    "original": "import net.minecraft.PotionItem;",
+    "replacement": "import net.minecraft.item.PotionItem;"
+  },
+  {
+    "original": "class_4537",
+    "replacement": "ThrowablePotionItem"
+  },
+  {
+    "original": "import net.minecraft.ThrowablePotionItem;",
+    "replacement": "import net.minecraft.item.ThrowablePotionItem;"
+  },
+  {
+    "original": "class_3152",
+    "replacement": "EmeraldOreFeature"
+  },
+  {
+    "original": "import net.minecraft.EmeraldOreFeature;",
+    "replacement": "import net.minecraft.world.gen.feature.EmeraldOreFeature;"
+  },
+  {
+    "original": "class_5498",
+    "replacement": "Perspective"
+  },
+  {
+    "original": "import net.minecraft.Perspective;",
+    "replacement": "import net.minecraft.client.option.Perspective;"
+  },
+  {
+    "original": "class_1429",
+    "replacement": "AnimalEntity"
+  },
+  {
+    "original": "import net.minecraft.AnimalEntity;",
+    "replacement": "import net.minecraft.entity.passive.AnimalEntity;"
+  },
+  {
+    "original": "class_1588",
+    "replacement": "HostileEntity"
+  },
+  {
+    "original": "import net.minecraft.HostileEntity;",
+    "replacement": "import net.minecraft.entity.mob.HostileEntity;"
+  },
+  {
+    "original": "class_2608",
+    "replacement": "DropperBlockEntity"
+  },
+  {
+    "original": "import net.minecraft.DropperBlockEntity;",
+    "replacement": "import net.minecraft.block.entity.DropperBlockEntity;"
+  },
+  {
+    "original": "class_5636",
+    "replacement": "CameraSubmersionType"
+  },
+  {
+    "original": "import net.minecraft.CameraSubmersionType;",
+    "replacement": "import net.minecraft.block.enums.CameraSubmersionType;"
+  },
+  {
+    "original": "class_758",
+    "replacement": "BackgroundRenderer"
+  },
+  {
+    "original": "import net.minecraft.BackgroundRenderer;",
+    "replacement": "import net.minecraft.client.render.BackgroundRenderer;"
+  },
+  {
+    "original": "class_338",
+    "replacement": "ChatHud"
+  },
+  {
+    "original": "import net.minecraft.ChatHud;",
+    "replacement": "import net.minecraft.client.gui.hud.ChatHud;"
+  },
+  {
+    "original": "class_7469",
+    "replacement": "MessageSignatureData"
+  },
+  {
+    "original": "import net.minecraft.MessageSignatureData;",
+    "replacement": "import net.minecraft.network.message.MessageSignatureData;"
+  },
+  {
+    "original": "class_6367",
+    "replacement": "SimpleFramebuffer"
+  },
+  {
+    "original": "import net.minecraft.SimpleFramebuffer;",
+    "replacement": "import net.minecraft.client.gl.SimpleFramebuffer;"
+  },
+  {
+    "original": "class_2398",
+    "replacement": "ParticleTypes"
+  },
+  {
+    "original": "import net.minecraft.ParticleTypes;",
+    "replacement": "import net.minecraft.particle.ParticleTypes;"
+  },
+  {
+    "original": "class_703",
+    "replacement": "Particle"
+  },
+  {
+    "original": "import net.minecraft.Particle;",
+    "replacement": "import net.minecraft.client.particle.Particle;"
+  },
+  {
+    "original": "class_323",
+    "replacement": "MonitorTracker"
+  },
+  {
+    "original": "import net.minecraft.MonitorTracker;",
+    "replacement": "import net.minecraft.client.util.MonitorTracker;"
+  },
+  {
+    "original": "class_3678",
+    "replacement": "WindowEventHandler"
+  },
+  {
+    "original": "import net.minecraft.WindowEventHandler;",
+    "replacement": "import net.minecraft.client.WindowEventHandler;"
+  },
+  {
+    "original": "class_543",
+    "replacement": "WindowSettings"
+  },
+  {
+    "original": "import net.minecraft.WindowSettings;",
+    "replacement": "import net.minecraft.client.WindowSettings;"
+  },
+  {
+    "original": "class_1701",
+    "replacement": "TntMinecartEntity"
+  },
+  {
+    "original": "import net.minecraft.TntMinecartEntity;",
+    "replacement": "import net.minecraft.entity.vehicle.TntMinecartEntity;"
+  },
+  {
+    "original": "class_8646",
+    "replacement": "ScoreboardDisplaySlot"
+  },
+  {
+    "original": "import net.minecraft.ScoreboardDisplaySlot;",
+    "replacement": "import net.minecraft.scoreboard.ScoreboardDisplaySlot;"
+  },
+  {
+    "original": "class_9015",
+    "replacement": "ScoreHolder"
+  },
+  {
+    "original": "import net.minecraft.ScoreHolder;",
+    "replacement": "import net.minecraft.scoreboard.ScoreHolder;"
+  },
+  {
+    "original": "class_1667",
+    "replacement": "ArrowEntity"
+  },
+
+  {
+    "original": "method_57826",
+    "replacement": "contains"
+  },
+  {
+    "original": "method_61125",
+    "replacement": "getMinPos"
+  },
+  {
+    "original": "method_49708",
+    "replacement": "isOf"
+  },
+  {
+    "original": "method_5529",
+    "replacement": "getAttacker"
+  },
+  {
+    "original": "method_11645",
+    "replacement": "getEntity"
+  },
+  {
+    "original": "method_36150",
+    "replacement": "getDeltaX"
+  },
+  {
+    "original": "method_36151",
+    "replacement": "getDeltaY"
+  },
+  {
+    "original": "method_36152",
+    "replacement": "getDeltaZ"
+  },
+  {
+    "original": "method_10744",
+    "replacement": "getPacketListener"
+  },
+  {
+    "original": "method_5809",
+    "replacement": "isOnFire"
+  },
+  {
+    "original": "method_7976",
+    "replacement": "getUseAction"
+  },
+  {
+    "original": "method_7344",
+    "replacement": "getHungerManager"
+  },
+  {
+    "original": "method_7586",
+    "replacement": "getFoodLevel"
+  },
+  {
+    "original": "method_5660",
+    "replacement": "setSneaking"
+  },
+  {
+    "original": "method_29328",
+    "replacement": "withBlockPos"
+  },
+  {
+    "original": "method_24802",
+    "replacement": "isInRange"
+  },
+  {
+    "original": "method_11470",
+    "replacement": "getStatus"
+  },
+  {
+    "original": "method_7346",
+    "replacement": "closeHandledScreen"
+  },
+  {
+    "original": "method_61082",
+    "replacement": "toBottomCenterPos"
+  },
+  {
+    "original": "method_56675",
+    "replacement": "getEquippedItems"
+  },
+  {
+    "original": "method_12273",
+    "replacement": "isOnGround"
+  },
+  {
+    "original": "method_12269",
+    "replacement": "getX"
+  },
+  {
+    "original": "method_12268",
+    "replacement": "getY"
+  },
+  {
+    "original": "method_12274",
+    "replacement": "getZ"
+  },
+  {
+    "original": "method_3144",
+    "replacement": "isRiding"
+  },
+  {
+    "original": "method_8316",
+    "replacement": "getFluidState"
+  },
+  {
+    "original": "method_39360",
+    "replacement": "isOf"
+  },
+  {
+    "original": "method_10747",
+    "replacement": "disconnect"
+  },
+  {
+    "original": "method_17388",
+    "replacement": "getRows"
+  },
+  {
+    "original": "method_7629",
+    "replacement": "getInventory"
+  },
+  {
+    "original": "method_5442",
+    "replacement": "isEmpty"
+  },
+  {
+    "original": "method_7379",
+    "replacement": "contains"
+  },
+  {
+    "original": "method_31043",
+    "replacement": "setPerspective"
+  },
+  {
+    "original": "method_31044",
+    "replacement": "getPerspective"
+  },
+  {
+    "original": "method_26205",
+    "replacement": "getMapColor"
+  },
+  {
+    "original": "method_7932",
+    "replacement": "getRarity"
+  },
+  {
+    "original": "method_42448",
+    "replacement": "getBobView"
+  },
+  {
+    "original": "method_1037",
+    "replacement": "rotateX"
+  },
+  {
+    "original": "method_1024",
+    "replacement": "rotateY"
+  },
+  {
+    "original": "method_6029",
+    "replacement": "getMovementSpeed"
+  },
+  {
+    "original": "method_16439",
+    "replacement": "lerp"
+  },
+  {
+    "original": "method_7853",
+    "replacement": "getUseAction"
+  },
+  {
+    "original": "method_60655",
+    "replacement": "of"
+  },
+  {
+    "original": "method_6026",
+    "replacement": "getStatusEffects"
+  },
+  {
+    "original": "method_5586",
+    "replacement": "getTranslationKey"
+  },
+  {
+    "original": "method_48267",
+    "replacement": "blur"
+  },
+  {
+    "original": "method_19334",
+    "replacement": "getSubmersionType"
+  },
+  {
+    "original": "method_19324",
+    "replacement": "moveBy"
+  },
+  {
+    "original": "method_19318",
+    "replacement": "clipToSpace"
+  },
+  {
+    "original": "method_55693",
+    "replacement": "getScale"
+  },
+  {
+    "original": "method_44811",
+    "replacement": "addMessage"
+  },
+  {
+    "original": "method_45729",
+    "replacement": "sendChatMessage"
+  },
+  {
+    "original": "method_18795",
+    "replacement": "movementInputToVelocity"
+  },
+  {
+    "original": "method_1230",
+    "replacement": "clear"
+  },
+  {
+    "original": "method_10295",
+    "replacement": "getType"
+  },
+  {
+    "original": "method_7327",
+    "replacement": "getScoreboard"
+  },
+  {
+    "original": "method_55430",
+    "replacement": "getScore"
+  },
+  {
+    "original": "method_55422",
+    "replacement": "fromName"
+  },
+  {
+    "original": "method_1189",
+    "replacement": "getObjectiveForSlot"
+  },
+  {
+    "original": "method_55397",
+    "replacement": "getScore"
+  },
+  {
+    "original": "method_20208",
+    "replacement": "isPathValid"
+  },
+  {
+    "original": "method_29184",
+    "replacement": "isPathCharacterValid"
+  },
+  {
+    "original": "method_60794",
+    "replacement": "endNullable"
+  },
+  {
+    "original": "method_55754",
+    "replacement": "getBlockInteractionRange"
+  },
+  {
+    "original": "method_23320",
+    "replacement": "getEyeY"
+  },
+  {
+    "original": "field_42320",
+    "replacement": "PLAYER_ATTACK"
+  },
+  {
+    "original": "field_1852",
+    "replacement": "hotbarKeys"
+  },
+  {
+    "original": "field_1831",
+    "replacement": "swapHandsKey"
+  },
+  {
+    "original": "field_1729",
+    "replacement": "mouse"
+  },
+  {
+    "original": "field_15910",
+    "replacement": "WATER"
+  },
+  {
+    "original": "field_15908",
+    "replacement": "LAVA"
+  },
+  {
+    "original": "field_17534",
+    "replacement": "CAKE"
+  },
+  {
+    "original": "field_7874",
+    "replacement": "id"
+  },
+  {
+    "original": "field_7761",
+    "replacement": "slots"
+  },
+  {
+    "original": "field_7873",
+    "replacement": "x"
+  },
+  {
+    "original": "field_7872",
+    "replacement": "y"
+  },
+  {
+    "original": "field_8786",
+    "replacement": "COBWEB"
+  },
+  {
+    "original": "field_16011",
+    "replacement": "color"
+  },
+  {
+    "original": "field_22019",
+    "replacement": "ANCIENT_DEBRIS"
+  },
+  {
+    "original": "field_8787",
+    "replacement": "DIAMOND_ORE"
+  },
+  {
+    "original": "field_29022",
+    "replacement": "DEEPSLATE_DIAMOND_ORE"
+  },
+  {
+    "original": "field_8775",
+    "replacement": "GOLD_ORE"
+  },
+  {
+    "original": "field_29019",
+    "replacement": "DEEPSLATE_GOLD_ORE"
+  },
+  {
+    "original": "field_28627",
+    "replacement": "speed"
+  },
+  {
+    "original": "field_7505",
+    "replacement": "prevStrideDistance"
+  },
+  {
+    "original": "field_7483",
+    "replacement": "strideDistance"
+  },
+  {
+    "original": "field_40718",
+    "replacement": "POSITIVE_Z"
+  },
+  {
+    "original": "field_41178",
+    "replacement": "ITEM"
+  },
+  {
+    "original": "field_18717",
+    "replacement": "pitch"
+  },
+  {
+    "original": "field_18718",
+    "replacement": "yaw"
+  },
+  {
+    "original": "field_5811",
+    "replacement": "Lnet/minecraft/class_1269;"
+  },
+  {
+    "original": "field_3699",
+    "replacement": "world"
+  },
+  {
+    "original": "field_4005",
+    "replacement": "zoom"
+  },
+  {
+    "original": "field_3988",
+    "replacement": "zoomX"
+  },
+  {
+    "original": "field_4004",
+    "replacement": "zoomY"
+  },
+  {
+    "original": "field_4025",
+    "replacement": "viewDistance"
+  },
+  {
+    "original": "field_5187",
+    "replacement": "handle"
+  },
+  {
+    "original": "field_1585",
+    "replacement": "POSITION_TEXTURE"
+  },
+  {
+    "original": "field_6251",
+    "replacement": "handSwingProgress"
+  },
+  {
+    "original": "method_55755",
+    "replacement": "getEntityInteractionRange"
+  },
+  {
+    "original": "import net.minecraft.ArrowEntity;",
+    "replacement": "import net.minecraft.entity.projectile.ArrowEntity;"
+  },
+  {
+    "original": "field_5925",
+    "replacement": "NIGHT_VISION"
+  },
+  {
+    "original": "class_2433",
+    "replacement": "WallPlayerSkullBlock"
+  },
+  {
+    "original": "import net.minecraft.WallPlayerSkullBlock;",
+    "replacement": "import net.minecraft.block.WallPlayerSkullBlock;"
+  },
+  {
+    "original": "class_2434",
+    "replacement": "VanillaEntityLootTableGenerator"
+  },
+  {
+    "original": "import net.minecraft.VanillaEntityLootTableGenerator;",
+    "replacement": "import net.minecraft.data.server.loottable.vanilla.VanillaEntityLootTableGenerator;"
+  },
+  {
+    "original": "class_2384",
+    "replacement": "InfestedBlock"
+  },
+  {
+    "original": "import net.minecraft.InfestedBlock;",
+    "replacement": "import net.minecraft.block.InfestedBlock;"
+  },
+  {
+    "original": "class_7422",
+    "replacement": "TrackedPosition"
+  },
+  {
+    "original": "import net.minecraft.TrackedPosition;",
+    "replacement": "import net.minecraft.entity.TrackedPosition;"
+  },
+  {
+    "original": "class_4050",
+    "replacement": "EntityPose"
+  },
+  {
+    "original": "import net.minecraft.EntityPose;",
+    "replacement": "import net.minecraft.entity.EntityPose;"
+  },
+  {
+    "original": "class_2435",
+    "replacement": "PlayerSkullBlock"
+  },
+  {
+    "original": "import net.minecraft.PlayerSkullBlock;",
+    "replacement": "import net.minecraft.block.PlayerSkullBlock;"
+  },
+  {
+    "original": "class_2436",
+    "replacement": "RedstoneBlock"
+  },
+  {
+    "original": "import net.minecraft.RedstoneBlock;",
+    "replacement": "import net.minecraft.block.RedstoneBlock;"
+  },
+  {
+    "original": "class_3043",
+    "replacement": "EffectCommand"
+  },
+  {
+    "original": "import net.minecraft.EffectCommand;",
+    "replacement": "import net.minecraft.server.command.EffectCommand;"
+  },
+  {
+    "original": "class_3044",
+    "replacement": "FossilFeature"
+  },
+  {
+    "original": "import net.minecraft.FossilFeature;",
+    "replacement": "import net.minecraft.world.gen.feature.FossilFeature;"
+  },
+  {
+    "original": "class_3045",
+    "replacement": "MeCommand"
+  },
+  {
+    "original": "import net.minecraft.MeCommand;",
+    "replacement": "import net.minecraft.server.command.MeCommand;"
+  },
+  {
+    "original": "class_3047",
+    "replacement": "GlowstoneBlobFeature"
+  },
+  {
+    "original": "import net.minecraft.GlowstoneBlobFeature;",
+    "replacement": "import net.minecraft.world.gen.feature.GlowstoneBlobFeature;"
+  },
+  {
+    "original": "class_3048",
+    "replacement": "EnchantCommand"
+  },
+  {
+    "original": "import net.minecraft.EnchantCommand;",
+    "replacement": "import net.minecraft.server.command.EnchantCommand;"
+  },
+  {
+    "original": "class_4902",
+    "replacement": "RealmsConnection"
+  },
+  {
+    "original": "import net.minecraft.RealmsConnection;",
+    "replacement": "import net.minecraft.client.realms.RealmsConnection;"
+  },
+  {
+    "original": "class_408",
+    "replacement": "ChatScreen"
+  },
+  {
+    "original": "import net.minecraft.ChatScreen;",
+    "replacement": "import net.minecraft.client.gui.screen.ChatScreen;"
+  },
+  {
+    "original": "class_6402",
+    "replacement": "ServerSamplerSource"
+  },
+  {
+    "original": "import net.minecraft.ServerSamplerSource;",
+    "replacement": "import net.minecraft.util.profiler.ServerSamplerSource;"
+  },
+  {
+    "original": "class_2743",
+    "replacement": "EntityVelocityUpdateS2CPacket"
+  },
+  {
+    "original": "import net.minecraft.EntityVelocityUpdateS2CPacket;",
+    "replacement": "import net.minecraft.network.packet.s2c.play.EntityVelocityUpdateS2CPacket;"
+  },
+  {
+    "original": "class_6382",
+    "replacement": "NarrationMessageBuilder"
+  },
+  {
+    "original": "import net.minecraft.NarrationMessageBuilder;",
+    "replacement": "import net.minecraft.client.gui.screen.narration.NarrationMessageBuilder;"
+  },
+  {
+    "original": "class_315",
+    "replacement": "GameOptions"
+  },
+  {
+    "original": "method_5814",
+    "replacement": "setPosition"
+  },
+  {
+    "original": "method_5875",
+    "replacement": "setNoGravity"
+  },
+  {
+    "original": "method_6016",
+    "replacement": "removeStatusEffect"
+  },
+  {
+    "original": "method_41753",
+    "replacement": "getValue"
+  },
+  {
+    "original": "method_1640",
+    "replacement": "write"
+  },
+  {
+    "original": "method_5584",
+    "replacement": "getDuration"
+  },
+  {
+    "original": "method_6092",
+    "replacement": "addStatusEffect"
+  },
+  {
+    "original": "method_18077",
+    "replacement": "getEntityCollision"
+  },
+  {
+    "original": "method_992",
+    "replacement": "raycast"
+  },
+  {
+    "original": "method_18380",
+    "replacement": "setPose"
+  },
+  {
+    "original": "method_15981",
+    "replacement": "fromTranslationKey"
+  },
+  {
+    "original": "method_1428",
+    "replacement": "getBoundKeyTranslationKey"
+  },
+  {
+    "original": "method_1416",
+    "replacement": "setKeyPressed"
+  },
+  {
+    "original": "method_1420",
+    "replacement": "onKeyPressed"
+  },
+  {
+    "original": "method_25441",
+    "replacement": "hasControlDown"
+  },
+  {
+    "original": "method_1455",
+    "replacement": "setClipboard"
+  },
+  {
+    "original": "method_1561",
+    "replacement": "getEntityRenderDispatcher"
+  },
+  {
+    "original": "method_5771",
+    "replacement": "isInLava"
+  },
+  {
+    "original": "method_11818",
+    "replacement": "getEntityId"
+  },
+  {
+    "original": "method_11815",
+    "replacement": "getVelocityX"
+  },
+  {
+    "original": "method_11816",
+    "replacement": "getVelocityY"
+  },
+  {
+    "original": "method_11819",
+    "replacement": "getVelocityZ"
+  },
+  {
+    "original": "method_5720",
+    "replacement": "getRotationVector"
+  },
+  {
+    "original": "method_6125",
+    "replacement": "setMovementSpeed"
+  },
+  {
+    "original": "method_42399",
+    "replacement": "emptyTooltip"
+  },
+  {
+    "original": "field_3904",
+    "replacement": "jumping"
+  },
+  {
+    "original": "field_3903",
+    "replacement": "sneaking"
+  },
+  {
+    "original": "field_4686",
+    "replacement": "camera"
+  },
+  {
+    "original": "field_6005",
+    "replacement": "boundingBox"
+  },
+  {
+    "original": "field_1840",
+    "replacement": "gamma"
+  },
+  {
+    "original": "import net.minecraft.GameOptions;",
+    "replacement": "import net.minecraft.client.option.GameOptions;"
+  },
+  {
+    "original": "class_7172",
+    "replacement": "SimpleOption"
+  },
+  {
+    "original": "import net.minecraft.SimpleOption;",
+    "replacement": "import net.minecraft.client.option.SimpleOption;"
+  },
+  {
+    "original": "class_1313",
+    "replacement": "MovementType"
+  },
+  {
+    "original": "import net.minecraft.MovementType;",
+    "replacement": "import net.minecraft.entity.MovementType;"
+  },
+  {
+    "original": "method_1551",
+    "replacement": "getInstance"
+  },
+  {
+    "original": "class_437",
+    "replacement": "Screen"
+  },
+  {
+    "original": "field_1755",
+    "replacement": "currentScreen"
+  },
+  {
+    "original": "method_1507",
+    "replacement": "setScreen"
+  },
+  {
+    "original": "field_1724",
+    "replacement": "player"
+  },
+  {
+    "original": "class_746",
+    "replacement": "ClientPlayerEntity"
+  },
+  {
+    "original": "method_25402",
+    "replacement": "mouseClicked"
+  },
+  {
+    "original": "method_25394",
+    "replacement": "render"
+  },
+  {
+    "original": "method_25406",
+    "replacement": "mouseReleased"
+  },
+  {
+    "original": "method_25404",
+    "replacement": "keyPressed"
+  },
+  {
+    "original": "method_43470",
+    "replacement": "literal"
+  },
+  {
+    "original": "class_2561",
+    "replacement": "Text"
+  },
+  {
+    "original": "method_51448",
+    "replacement": "getMatrices"
+  },
+  {
+    "original": "class_1799",
+    "replacement": "ItemStack"
+  },
+  {
+    "original": "class_1935",
+    "replacement": "ItemConvertible"
+  },
+  {
+    "original": "class_1802",
+    "replacement": "Items"
+  },
+  {
+    "original": "class_332",
+    "replacement": "DrawContext"
+  },
+  {
+    "original": "method_25294",
+    "replacement": "fill"
+  },
+  {
+    "original": "field_8575",
+    "replacement": "PLAYER_HEAD"
+  },
+  {
+    "original": "class_2596",
+    "replacement": "Packet"
+  },
+  {
+    "original": "method_2883",
+    "replacement": "sendPacket"
+  },
+  {
+    "original": "method_1562",
+    "replacement": "getNetworkHandler"
+  },
+  {
+    "original": "field_3944",
+    "replacement": "networkHandler"
+  },
+  {
+    "original": "class_243",
+    "replacement": "Vec3d"
+  },
+  {
+    "original": "class_2873",
+    "replacement": "CreativeInventoryActionC2SPacket"
+  },
+  {
+    "original": "method_10743",
+    "replacement": "send"
+  },
+  {
+    "original": "class_2828",
+    "replacement": "PlayerMoveC2SPacket"
+  },
+  {
+    "original": "class_2829",
+    "replacement": "PositionAndOnGround"
+  },
+  {
+    "original": "method_48296",
+    "replacement": "getConnection"
+  },
+  {
+    "original": "method_10216",
+    "replacement": "getX"
+  },
+  {
+    "original": "method_10214",
+    "replacement": "getY"
+  },
+  {
+    "original": "method_10215",
+    "replacement": "getZ"
+  },
+  {
+    "original": "method_24828",
+    "replacement": "isOnGround"
+  },
+  {
+    "original": "class_1309",
+    "replacement": "LivingEntity"
+  },
+  {
+    "original": "method_5477",
+    "replacement": "getName"
+  },
+  {
+    "original": "field_1352",
+    "replacement": "x"
+  },
+  {
+    "original": "field_1351",
+    "replacement": "y"
+  },
+  {
+    "original": "field_1350",
+    "replacement": "z"
+  },
+  {
+    "original": "method_23317",
+    "replacement": "getX"
+  },
+  {
+    "original": "method_23318",
+    "replacement": "getY"
+  },
+  {
+    "original": "method_23321",
+    "replacement": "getZ"
+  },
+  {
+    "original": "method_15355",
+    "replacement": "sqrt"
+  },
+  {
+    "original": "method_15338",
+    "replacement": "wrapDegrees"
+  },
+  {
+    "original": "class_1297",
+    "replacement": "Entity"
+  },
+  {
+    "original": "class_3532",
+    "replacement": "MathHelper"
+  },
+  {
+    "original": "class_1268",
+    "replacement": "Hand"
+  },
+  {
+    "original": "class_1661",
+    "replacement": "PlayerInventory"
+  },
+  {
+    "original": "class_1792",
+    "replacement": "Item"
+  },
+  {
+    "original": "field_7545",
+    "replacement": "selectedSlot"
+  },
+  {
+    "original": "method_5998",
+    "replacement": "getStackInHand"
+  },
+  {
+    "original": "method_31548",
+    "replacement": "getInventory"
+  },
+  {
+    "original": "method_7922",
+    "replacement": "getTranslationKey"
+  },
+  {
+    "original": "method_5438",
+    "replacement": "getStack"
+  },
+  {
+    "original": "method_7909",
+    "replacement": "getItem"
+  },
+  {
+    "original": "method_31574",
+    "replacement": "isOf"
+  },
+  {
+    "original": "method_1444",
+    "replacement": "getCode"
+  },
+  {
+    "original": "class_304",
+    "replacement": "KeyBinding"
+  },
+  {
+    "original": "method_1569",
+    "replacement": "isWindowFocused"
+  },
+  {
+    "original": "method_30163",
+    "replacement": "of"
+  },
+  {
+    "original": "method_6032",
+    "replacement": "getHealth"
+  },
+  {
+    "original": "class_465",
+    "replacement": "HandledScreen"
+  },
+  {
+    "original": "class_1735",
+    "replacement": "Slot"
+  },
+  {
+    "original": "class_2586",
+    "replacement": "BlockEntity"
+  },
+  {
+    "original": "class_2791",
+    "replacement": "Chunk"
+  },
+  {
+    "original": "class_2338",
+    "replacement": "BlockPos"
+  },
+  {
+    "original": "method_10263",
+    "replacement": "getX"
+  },
+  {
+    "original": "method_10264",
+    "replacement": "getY"
+  },
+  {
+    "original": "method_10260",
+    "replacement": "getZ"
+  },
+  {
+    "original": "field_1687",
+    "replacement": "world"
+  },
+  {
+    "original": "method_6058",
+    "replacement": "getActiveHand"
+  },
+  {
+    "original": "class_1269",
+    "replacement": "ActionResult"
+  },
+  {
+    "original": "class_1922",
+    "replacement": "BlockView"
+  },
+  {
+    "original": "class_2246",
+    "replacement": "Blocks"
+  },
+  {
+    "original": "class_2248",
+    "replacement": "Block"
+  },
+  {
+    "original": "class_2350",
+    "replacement": "Direction"
+  },
+  {
+    "original": "class_2382",
+    "replacement": "Vec3i"
+  },
+  {
+    "original": "class_259",
+    "replacement": "VoxelShapes"
+  },
+  {
+    "original": "class_265",
+    "replacement": "VoxelShape"
+  },
+  {
+    "original": "class_2680",
+    "replacement": "BlockState"
+  },
+  {
+    "original": "class_2769",
+    "replacement": "Property"
+  },
+  {
+    "original": "class_3965",
+    "replacement": "BlockHitResult"
+  },
+  {
+    "original": "class_4969",
+    "replacement": "RespawnAnchorBlock"
+  },
+  {
+    "original": "field_1761",
+    "replacement": "interactionManager"
+  },
+  {
+    "original": "method_2896",
+    "replacement": "interactBlock"
+  },
+  {
+    "original": "method_1073",
+    "replacement": "empty"
+  },
+  {
+    "original": "method_996",
+    "replacement": "offset"
+  },
+  {
+    "original": "method_1107",
+    "replacement": "getBoundingBox"
+  },
+  {
+    "original": "method_26218",
+    "replacement": "getOutlineShape"
+  },
+  {
+    "original": "method_26215",
+    "replacement": "isAir"
+  },
+  {
+    "original": "method_11654",
+    "replacement": "get"
+  },
+  {
+    "original": "method_8320",
+    "replacement": "getBlockState"
+  },
+  {
+    "original": "method_26204",
+    "replacement": "getBlock"
+  },
+  {
+    "original": "method_2935",
+    "replacement": "getChunkManager"
+  },
+  {
+    "original": "method_12004",
+    "replacement": "getPos"
+  },
+  {
+    "original": "field_9181",
+    "replacement": "x"
+  },
+  {
+    "original": "field_9180",
+    "replacement": "z"
+  },
+  {
+    "original": "method_12123",
+    "replacement": "isChunkLoaded"
+  },
+  {
+    "original": "class_1923",
+    "replacement": "ChunkPos"
+  },
+  {
+    "original": "class_4076",
+    "replacement": "ChunkSectionPos"
+  },
+  {
+    "original": "class_2818",
+    "replacement": "WorldChunk"
+  },
+  {
+    "original": "method_12214",
+    "replacement": "getBlockEntities"
+  },
+  {
+    "original": "method_18688",
+    "replacement": "getBlockCoord"
+  },
+  {
+    "original": "method_31607",
+    "replacement": "getBottomY"
+  },
+  {
+    "original": "method_31604",
+    "replacement": "sectionIndexToCoord"
+  },
+  {
+    "original": "method_12040",
+    "replacement": "getHighestNonEmptySection"
+  },
+  {
+    "original": "method_8393",
+    "replacement": "isChunkLoaded"
+  },
+  {
+    "original": "method_8497",
+    "replacement": "getChunk"
+  },
+  {
+    "original": "method_31476",
+    "replacement": "getChunkPos"
+  },
+  {
+    "original": "method_38521",
+    "replacement": "getClampedViewDistance"
+  },
+  {
+    "original": "field_1690",
+    "replacement": "options"
+  },
+  {
+    "original": "class_640",
+    "replacement": "PlayerListEntry"
+  },
+  {
+    "original": "class_1511",
+    "replacement": "EndCrystalEntity"
+  },
+  {
+    "original": "class_1934",
+    "replacement": "GameMode"
+  },
+  {
+    "original": "class_1678",
+    "replacement": "ShulkerBulletEntity"
+  },
+  {
+    "original": "class_1657",
+    "replacement": "PlayerEntity"
+  },
+  {
+    "original": "method_31481",
+    "replacement": "isRemoved"
+  },
+  {
+    "original": "method_10084",
+    "replacement": "up"
+  },
+  {
+    "original": "method_8390",
+    "replacement": "getEntitiesByClass"
+  },
+  {
+    "original": "method_989",
+    "replacement": "offset"
+  },
+  {
+    "original": "method_22347",
+    "replacement": "isAir"
+  },
+  {
+    "original": "method_1012",
+    "replacement": "stretch"
+  },
+  {
+    "original": "method_16436",
+    "replacement": "lerp"
+  },
+  {
+    "original": "field_6038",
+    "replacement": "lastRenderX"
+  },
+  {
+    "original": "field_5971",
+    "replacement": "lastRenderY"
+  },
+  {
+    "original": "field_5989",
+    "replacement": "lastRenderZ"
+  },
+  {
+    "original": "method_18112",
+    "replacement": "getEntities"
+  },
+  {
+    "original": "method_5739",
+    "replacement": "distanceTo"
+  },
+  {
+    "original": "method_18456",
+    "replacement": "getPlayers"
+  },
+  {
+    "original": "method_5845",
+    "replacement": "getUuidAsString"
+  },
+  {
+    "original": "method_2958",
+    "replacement": "getGameMode"
+  },
+  {
+    "original": "method_5667",
+    "replacement": "getUuid"
+  },
+  {
+    "original": "method_2871",
+    "replacement": "getPlayerListEntry"
+  },
+  {
+    "original": "class_4587",
+    "replacement": "MatrixStack"
+  },
+  {
+    "original": "class_4184",
+    "replacement": "Camera"
+  },
+  {
+    "original": "class_757",
+    "replacement": "GameRenderer"
+  },
+  {
+    "original": "class_765",
+    "replacement": "LightmapTextureManager"
+  },
+  {
+    "original": "import net.minecraft.MatrixStack;",
+    "replacement": "import net.minecraft.client.util.math.MatrixStack;"
+  },
+  {
+    "original": "import net.minecraft.GameRenderer;",
+    "replacement": "import net.minecraft.client.render.GameRenderer;"
+  },
+  {
+    "original": "import net.minecraft.Camera;",
+    "replacement": "import net.minecraft.client.render.Camera;"
+  },
+  {
+    "original": "import net.minecraft.Packet;",
+    "replacement": "import net.minecraft.network.packet.Packet;"
+  },
+  {
+    "original": "class_286",
+    "replacement": "BufferRenderer"
+  },
+  {
+    "original": "class_287",
+    "replacement": "BufferBuilder"
+  },
+  {
+    "original": "class_289",
+    "replacement": "Tessellator"
+  },
+  {
+    "original": "class_1738",
+    "replacement": "ArmorItem"
+  },
+  {
+    "original": "import net.minecraft.ArmorItem;",
+    "replacement": "import net.minecraft.item.ArmorItem;"
+  },
+  {
+    "original": "class_2684",
+    "replacement": "EntityS2CPacket"
+  },
+  {
+    "original": "import net.minecraft.EntityS2CPacket;",
+    "replacement": "import net.minecraft.network.packet.s2c.play.EntityS2CPacket;"
+  },
+  {
+    "original": "class_2815",
+    "replacement": "CloseHandledScreenC2SPacket"
+  },
+  {
+    "original": "import net.minecraft.CloseHandledScreenC2SPacket;",
+    "replacement": "import net.minecraft.network.packet.c2s.play.CloseHandledScreenC2SPacket;"
+  },
+  {
+    "original": "class_1058",
+    "replacement": "Sprite"
+  },
+  {
+    "original": "import net.minecraft.Sprite;",
+    "replacement": "import net.minecraft.client.texture.Sprite;"
+  },
+  {
+    "original": "class_4603",
+    "replacement": "InGameOverlayRenderer"
+  },
+  {
+    "original": "import net.minecraft.InGameOverlayRenderer;",
+    "replacement": "import net.minecraft.client.gui.hud.InGameOverlayRenderer;"
+  },
+  {
+    "original": "class_2874",
+    "replacement": "DimensionType"
+  },
+  {
+    "original": "import net.minecraft.DimensionType;",
+    "replacement": "import net.minecraft.world.dimension.DimensionType;"
+  },
+  {
+    "original": "class_702",
+    "replacement": "ParticleManager"
+  },
+  {
+    "original": "import net.minecraft.ParticleManager;",
+    "replacement": "import net.minecraft.client.particle.ParticleManager;"
+  },
+  {
+    "original": "class_1007",
+    "replacement": "PlayerEntityRenderer"
+  },
+  {
+    "original": "field_8037",
+    "replacement": "EMPTY"
+  },
+  {
+    "original": "class_824",
+    "replacement": "BlockEntityRenderDispatcher"
+  },
+  {
+    "original": "import net.minecraft.BlockEntityRenderDispatcher;",
+    "replacement": "import net.minecraft.client.render.block.entity.BlockEntityRenderDispatcher;"
+  },
+  {
+    "original": "method_25290",
+    "replacement": "drawTexture"
+  },
+  {
+    "original": "method_2968",
+    "replacement": "getSkinTexture"
+  },
+  {
+    "original": "method_7919",
+    "replacement": "getDamage"
+  },
+  {
+    "original": "method_7936",
+    "replacement": "getMaxDamage"
+  },
+  {
+    "original": "method_18800",
+    "replacement": "setVelocity"
+  },
+  {
+    "original": "import net.minecraft.PlayerEntityRenderer;",
+    "replacement": "import net.minecraft.client.render.entity.PlayerEntityRenderer;"
+  },
+  {
+    "original": "class_3222",
+    "replacement": "ServerPlayerEntity"
+  },
+  {
+    "original": "import net.minecraft.ServerPlayerEntity;",
+    "replacement": "import net.minecraft.server.network.ServerPlayerEntity;"
+  },
+  {
+    "original": "class_2189",
+    "replacement": "AirBlock"
+  },
+  {
+    "original": "import net.minecraft.AirBlock;",
+    "replacement": "import net.minecraft.block.AirBlock;"
+  },
+  {
+    "original": "class_1770",
+    "replacement": "ElytraItem"
+  },
+  {
+    "original": "import net.minecraft.ElytraItem;",
+    "replacement": "import net.minecraft.item.ElytraItem;"
+  },
+  {
+    "original": "class_290",
+    "replacement": "VertexFormats"
+  },
+  {
+    "original": "class_293",
+    "replacement": "VertexFormat"
+  },
+  {
+    "original": "class_2960",
+    "replacement": "Identifier"
+  },
+  {
+    "original": "import net.minecraft.MinecraftClient;",
+    "replacement": "import net.minecraft.client.MinecraftClient;"
+  },
+  {
+    "original": "method_22903",
+    "replacement": "push"
+  },
+  {
+    "original": "method_22980",
+    "replacement": "drawBox"
+  },
+  {
+    "original": "method_46416",
+    "replacement": "translate"
+  },
+  {
+    "original": "method_22905",
+    "replacement": "scale"
+  },
+  {
+    "original": "method_34543",
+    "replacement": "getPositionTexColorProgram"
+  },
+  {
+    "original": "method_1348",
+    "replacement": "getInstance"
+  },
+  {
+    "original": "method_1349",
+    "replacement": "getBuffer"
+  },
+  {
+    "original": "method_23760",
+    "replacement": "peek"
+  },
+  {
+    "original": "method_23761",
+    "replacement": "getPositionMatrix"
+  },
+  {
+    "original": "method_1328",
+    "replacement": "begin"
+  },
+  {
+    "original": "method_22918",
+    "replacement": "vertex"
+  },
+  {
+    "original": "method_22913",
+    "replacement": "texture"
+  },
+  {
+    "original": "method_22915",
+    "replacement": "color"
+  },
+  {
+    "original": "method_1344",
+    "replacement": "next"
+  },
+  {
+    "original": "method_43433",
+    "replacement": "drawWithGlobalProgram"
+  },
+  {
+    "original": "method_1326",
+    "replacement": "end"
+  },
+  {
+    "original": "method_22909",
+    "replacement": "pop"
+  },
+  {
+    "original": "method_22683",
+    "replacement": "getWindow"
+  },
+  {
+    "original": "method_4495",
+    "replacement": "getScaleFactor"
+  },
+  {
+    "original": "class_5596",
+    "replacement": "DrawMode"
+  },
+  {
+    "original": "field_1575",
+    "replacement": "POSITION_TEXTURE_COLOR"
+  },
+  {
+    "original": "class_7433",
+    "replacement": "BuiltBuffer"
+  },
+  {
+    "original": "import net.minecraft.BufferBuilder;",
+    "replacement": "import net.minecraft.client.render.BufferBuilder;"
+  },
+  {
+    "original": "import net.minecraft.BufferRenderer;",
+    "replacement": "import net.minecraft.client.render.BufferRenderer;"
+  },
+  {
+    "original": "import net.minecraft.Tessellator;",
+    "replacement": "import net.minecraft.client.render.Tessellator;"
+  },
+  {
+    "original": "import net.minecraft.VertexFormats;",
+    "replacement": "import net.minecraft.client.render.VertexFormats;"
+  },
+  {
+    "original": "import net.minecraft.VertexFormat;",
+    "replacement": "import net.minecraft.client.render.VertexFormat;"
+  },
+  {
+    "original": "import net.minecraft.Identifier;",
+    "replacement": "import net.minecraft.util.Identifier;"
+  },
+  {
+    "original": "method_1531",
+    "replacement": "getTextureManager"
+  },
+  {
+    "original": "class_1011",
+    "replacement": "NativeImage"
+  },
+  {
+    "original": "class_1043",
+    "replacement": "NativeImageBackedTexture"
+  },
+  {
+    "original": "class_1044",
+    "replacement": "AbstractTexture"
+  },
+  {
+    "original": "method_4615",
+    "replacement": "destroyTexture"
+  },
+  {
+    "original": "method_4616",
+    "replacement": "registerTexture"
+  },
+  {
+    "original": "import net.minecraft.NativeImage;",
+    "replacement": "import net.minecraft.client.texture.NativeImage;"
+  },
+  {
+    "original": "import net.minecraft.NativeImageBackedTexture;",
+    "replacement": "import net.minecraft.client.texture.NativeImageBackedTexture;"
+  },
+  {
+    "original": "import net.minecraft.AbstractTexture;",
+    "replacement": "import net.minecraft.client.texture.AbstractTexture;"
+  },
+  {
+    "original": "method_4324",
+    "replacement": "read"
+  },
+  {
+    "original": "import net.minecraft.DrawContext;",
+    "replacement": "import net.minecraft.client.gui.DrawContext;"
+  },
+  {
+    "original": "import net.minecraft.Text;",
+    "replacement": "import net.minecraft.text.Text;"
+  },
+  {
+    "original": "import net.minecraft.Screen;",
+    "replacement": "import net.minecraft.client.gui.screen.Screen;"
+  },
+  {
+    "original": "import net.minecraft.ItemStack;",
+    "replacement": "import net.minecraft.item.ItemStack;"
+  },
+  {
+    "original": "import net.minecraft.ItemConvertible;",
+    "replacement": "import net.minecraft.item.ItemConvertible;"
+  },
+  {
+    "original": "import net.minecraft.Items;",
+    "replacement": "import net.minecraft.item.Items;"
+  },
+  {
+    "original": "import net.minecraft.MathHelper;",
+    "replacement": "import net.minecraft.util.math.MathHelper;"
+  },
+  {
+    "original": "import net.minecraft.PlayerEntity;",
+    "replacement": "import net.minecraft.entity.player.PlayerEntity;"
+  },
+  {
+    "original": "import net.minecraft.Entity;",
+    "replacement": "import net.minecraft.entity.Entity;"
+  },
+  {
+    "original": "class_239",
+    "replacement": "HitResult"
+  },
+  {
+    "original": "import net.minecraft.HitResult;",
+    "replacement": "import net.minecraft.util.hit.HitResult;"
+  },
+  {
+    "original": "class_3966",
+    "replacement": "EntityHitResult"
+  },
+  {
+    "original": "import net.minecraft.EntityHitResult;",
+    "replacement": "import net.minecraft.util.hit.EntityHitResult;"
+  },
+  {
+    "original": "class_5819",
+    "replacement": "Random"
+  },
+  {
+    "original": "import net.minecraft.Random;",
+    "replacement": "import net.minecraft.util.math.random.Random;"
+  },
+  {
+    "original": "method_17783",
+    "replacement": "getType"
+  },
+  {
+    "original": "field_1765",
+    "replacement": "crosshairTarget"
+  },
+  {
+    "original": "method_36455",
+    "replacement": "getPitch"
+  },
+  {
+    "original": "method_19538",
+    "replacement": "getPos"
+  },
+  {
+    "original": "method_5722",
+    "replacement": "isTeammate"
+  },
+  {
+    "original": "method_22861",
+    "replacement": "getTeamColorValue"
+  },
+  {
+    "original": "method_36454",
+    "replacement": "getYaw"
+  },
+  {
+    "original": "method_36457",
+    "replacement": "setPitch"
+  },
+  {
+    "original": "method_36456",
+    "replacement": "setYaw"
+  },
+  {
+    "original": "method_17821",
+    "replacement": "lerpAngleDegrees"
+  },
+  {
+    "original": "method_6057",
+    "replacement": "canSee"
+  },
+  {
+    "original": "method_2923",
+    "replacement": "isBreakingBlock"
+  },
+  {
+    "original": "method_29504",
+    "replacement": "isDead"
+  },
+  {
+    "original": "method_5829",
+    "replacement": "getBoundingBox"
+  },
+  {
+    "original": "method_1005",
+    "replacement": "getCenter"
+  },
+  {
+    "original": "method_43047",
+    "replacement": "create"
+  },
+  {
+    "original": "method_49272",
+    "replacement": "addRandom"
+  },
+  {
+    "original": "method_6047",
+    "replacement": "getMainHandStack"
+  },
+  {
+    "original": "field_1886",
+    "replacement": "attackKey"
+  },
+  {
+    "original": "method_1434",
+    "replacement": "isPressed"
+  },
+  {
+    "original": "class_240",
+    "replacement": "Type"
+  },
+  {
+    "original": "field_1331",
+    "replacement": "ENTITY"
+  },
+  {
+    "original": "import net.minecraft.BlockHitResult;",
+    "replacement": "import net.minecraft.util.hit.BlockHitResult;"
+  },
+  {
+    "original": "import net.minecraft.BlockPos;",
+    "replacement": "import net.minecraft.util.math.BlockPos;"
+  },
+  {
+    "original": "import net.minecraft.Blocks;",
+    "replacement": "import net.minecraft.block.Blocks;"
+  },
+  {
+    "original": "method_6115",
+    "replacement": "isUsingItem"
+  },
+  {
+    "original": "method_17777",
+    "replacement": "getBlockPos"
+  },
+  {
+    "original": "field_8801",
+    "replacement": "GLOWSTONE"
+  },
+  {
+    "original": "field_1904",
+    "replacement": "useKey"
+  },
+  {
+    "original": "field_23152",
+    "replacement": "RESPAWN_ANCHOR"
+  },
+  {
+    "original": "import net.minecraft.ActionResult;",
+    "replacement": "import net.minecraft.util.ActionResult;"
+  },
+  {
+    "original": "import net.minecraft.BlockState;",
+    "replacement": "import net.minecraft.block.BlockState;"
+  },
+  {
+    "original": "import net.minecraft.Block;",
+    "replacement": "import net.minecraft.block.Block;"
+  },
+  {
+    "original": "import net.minecraft.BlockView;",
+    "replacement": "import net.minecraft.world.BlockView;"
+  },
+  {
+    "original": "import net.minecraft.Direction;",
+    "replacement": "import net.minecraft.util.math.Direction;"
+  },
+  {
+    "original": "import net.minecraft.Vec3d;",
+    "replacement": "import net.minecraft.util.math.Vec3d;"
+  },
+  {
+    "original": "import net.minecraft.RespawnAnchorBlock;",
+    "replacement": "import net.minecraft.block.RespawnAnchorBlock;"
+  },
+  {
+    "original": "import net.minecraft.Property;",
+    "replacement": "import net.minecraft.screen.Property;"
+  },
+  {
+    "original": "field_23153",
+    "replacement": "CHARGES"
+  },
+  {
+    "original": "import net.minecraft.BlockEntity;",
+    "replacement": "import net.minecraft.block.entity.BlockEntity;"
+  },
+  {
+    "original": "import net.minecraft.VoxelShape;",
+    "replacement": "import net.minecraft.util.shape.VoxelShape;"
+  },
+  {
+    "original": "import net.minecraft.VoxelShapes;",
+    "replacement": "import net.minecraft.util.shape.VoxelShapes;"
+  },
+  {
+    "original": "class_238",
+    "replacement": "Box"
+  },
+  {
+    "original": "import net.minecraft.Vec3i;",
+    "replacement": "import net.minecraft.util.math.Vec3i;"
+  },
+  {
+    "original": "import net.minecraft.Box;",
+    "replacement": "import net.minecraft.util.math.Box;"
+  },
+  {
+    "original": "field_23141",
+    "replacement": "RESPAWN_ANCHOR"
+  },
+  {
+    "original": "class_4970",
+    "replacement": "AbstractBlock"
+  },
+  {
+    "original": "import net.minecraft.AbstractBlock;",
+    "replacement": "import net.minecraft.block.AbstractBlock;"
+  },
+  {
+    "original": "import net.minecraft.Chunk;",
+    "replacement": "import net.minecraft.world.chunk.Chunk;"
+  },
+  {
+    "original": "class_631",
+    "replacement": "ClientChunkManager"
+  },
+  {
+    "original": "import net.minecraft.ClientChunkManager;",
+    "replacement": "import net.minecraft.client.world.ClientChunkManager;"
+  },
+  {
+    "original": "class_3681",
+    "replacement": "ClientChunkMap"
+  },
+  {
+    "original": "import net.minecraft.WorldChunk;",
+    "replacement": "import net.minecraft.world.chunk.WorldChunk;"
+  },
+  {
+    "original": "class_638",
+    "replacement": "ClientWorld"
+  },
+  {
+    "original": "import net.minecraft.ClientWorld;",
+    "replacement": "import net.minecraft.client.world.ClientWorld;"
+  },
+  {
+    "original": "class_742",
+    "replacement": "AbstractClientPlayerEntity"
+  },
+  {
+    "original": "import net.minecraft.ClientPlayerEntity;",
+    "replacement": "import net.minecraft.client.network.ClientPlayerEntity;"
+  },
+  {
+    "original": "import net.minecraft.AbstractClientPlayerEntity;",
+    "replacement": "import net.minecraft.client.network.AbstractClientPlayerEntity;"
+  },
+  {
+    "original": "class_634",
+    "replacement": "ClientPlayNetworkHandler"
+  },
+  {
+    "original": "class_1937",
+    "replacement": "World"
+  },
+  {
+    "original": "class_2663",
+    "replacement": "EntityStatusS2CPacket"
+  },
+  {
+    "original": "import net.minecraft.World;",
+    "replacement": "import net.minecraft.world.World;\n"
+  },
+  {
+    "original": "import net.minecraft.EntityStatusS2CPacket;",
+    "replacement": "import net.minecraft.network.packet.s2c.play.EntityStatusS2CPacket;\n"
+  },
+  {
+    "original": "import net.minecraft.ClientPlayNetworkHandler;",
+    "replacement": "import net.minecraft.client.network.ClientPlayNetworkHandler;\n"
+  },
+  {
+    "original": "method_11469",
+    "replacement": "getEntity"
+  },
+  {
+    "original": "import net.minecraft.Slot;",
+    "replacement": "import net.minecraft.screen.slot.Slot;\n"
+  },
+  {
+    "original": "import net.minecraft.HandledScreen;",
+    "replacement": "import net.minecraft.client.gui.screen.ingame.HandledScreen;\n"
+  },
+  {
+    "original": "class_1927",
+    "replacement": "Explosion"
+  },
+  {
+    "original": "import net.minecraft.Explosion;",
+    "replacement": "import net.minecraft.world.explosion.Explosion;"
+  },
+  {
+    "original": "class_4179",
+    "replacement": "DestructionType"
+  },
+  {
+    "original": "field_9187",
+    "replacement": "world"
+  },
+  {
+    "original": "field_9185",
+    "replacement": "entity"
+  },
+  {
+    "original": "field_9195",
+    "replacement": "x"
+  },
+  {
+    "original": "field_9192",
+    "replacement": "y"
+  },
+  {
+    "original": "field_9189",
+    "replacement": "z"
+  },
+  {
+    "original": "field_9190",
+    "replacement": "power"
+  },
+  {
+    "original": "field_9186",
+    "replacement": "createFire"
+  },
+  {
+    "original": "field_9184",
+    "replacement": "destructionType"
+  },
+  {
+    "original": "class_377",
+    "replacement": "FontStorage"
+  },
+  {
+    "original": "import net.minecraft.FontStorage;",
+    "replacement": "import net.minecraft.client.font.FontStorage;"
+  },
+  {
+    "original": "class_378",
+    "replacement": "FontManager"
+  },
+  {
+    "original": "class_327",
+    "replacement": "TextRenderer"
+  },
+  {
+    "original": "import net.minecraft.FontManager;",
+    "replacement": "import net.minecraft.client.font.FontManager;"
+  },
+  {
+    "original": "import net.minecraft.TextRenderer;",
+    "replacement": "import net.minecraft.client.font.TextRenderer;"
+  },
+  {
+    "original": "class_329",
+    "replacement": "InGameHud"
+  },
+  {
+    "original": "import net.minecraft.InGameHud;",
+    "replacement": "import net.minecraft.client.gui.hud.InGameHud;"
+  },
+  {
+    "original": "class_3675",
+    "replacement": "InputUtil"
+  },
+  {
+    "original": "import net.minecraft.InputUtil;",
+    "replacement": "import net.minecraft.client.util.InputUtil;"
+  },
+  {
+    "original": "import net.minecraft.KeyBinding;",
+    "replacement": "import net.minecraft.client.option.KeyBinding;"
+  },
+  {
+    "original": "class_306",
+    "replacement": "Key"
+  },
+  {
+    "original": "class_309",
+    "replacement": "Keyboard"
+  },
+  {
+    "original": "import net.minecraft.Keyboard;",
+    "replacement": "import net.minecraft.client.Keyboard;"
+  },
+  {
+    "original": "class_3611",
+    "replacement": "Fluid"
+  },
+  {
+    "original": "class_6862",
+    "replacement": "TagKey"
+  },
+  {
+    "original": "method_5864",
+    "replacement": "getType"
+  },
+  {
+    "original": "class_1299",
+    "replacement": "EntityType"
+  },
+  {
+    "original": "class_542",
+    "replacement": "RunArgs"
+  },
+  {
+    "original": "import net.minecraft.EntityType;",
+    "replacement": "import net.minecraft.entity.EntityType;"
+  },
+  {
+    "original": "import net.minecraft.RunArgs;",
+    "replacement": "import net.minecraft.client.RunArgs;"
+  },
+  {
+    "original": "method_31747",
+    "replacement": "isPlayer"
+  },
+  {
+    "original": "method_23286",
+    "replacement": "setColor"
+  },
+  {
+    "original": "class_4618",
+    "replacement": "OutlineVertexConsumerProvider"
+  },
+  {
+    "original": "import net.minecraft.OutlineVertexConsumerProvider;",
+    "replacement": "import net.minecraft.client.render.OutlineVertexConsumerProvider;"
+  },
+  {
+    "original": "class_761",
+    "replacement": "WorldRenderer"
+  },
+  {
+    "original": "class_4597",
+    "replacement": "VertexConsumerProvider"
+  },
+  {
+    "original": "import net.minecraft.VertexConsumer;",
+    "replacement": "import net.minecraft.client.render.VertexConsumer;"
+  },
+  {
+    "original": "import net.minecraft.WorldRenderer;",
+    "replacement": "import net.minecraft.client.render.WorldRenderer;"
+  },
+  {
+    "original": "field_6097",
+    "replacement": "PLAYER"
+  },
+  {
+    "original": "field_6082",
+    "replacement": "ENDER_PEARL"
+  },
+  {
+    "original": "field_6052",
+    "replacement": "ITEM"
+  },
+  {
+    "original": "field_6077",
+    "replacement": "VILLAGER"
+  },
+  {
+    "original": "import net.minecraft.Fluid;",
+    "replacement": "import net.minecraft.fluid.Fluid;"
+  },
+  {
+    "original": "import net.minecraft.LivingEntity;",
+    "replacement": "import net.minecraft.entity.LivingEntity;"
+  },
+  {
+    "original": "import net.minecraft.TagKey;",
+    "replacement": "import net.minecraft.registry.tag.TagKey;"
+  },
+  {
+    "original": "import net.minecraft.Hand;",
+    "replacement": "import net.minecraft.util.Hand;"
+  },
+  {
+    "original": "class_2846",
+    "replacement": "PlayerActionC2SPacket"
+  },
+  {
+    "original": "class_2847",
+    "replacement": "Action"
+  },
+  {
+    "original": "import net.minecraft.PlayerActionC2SPacket;",
+    "replacement": "import net.minecraft.network.packet.c2s.play.PlayerActionC2SPacket;"
+  },
+  {
+    "original": "class_320",
+    "replacement": "Session"
+  },
+  {
+    "original": "import net.minecraft.Session;",
+    "replacement": "import net.minecraft.client.util.Session;"
+  },
+  {
+    "original": "class_5562",
+    "replacement": "BlockEntityTickInvoker"
+  },
+  {
+    "original": "import net.minecraft.BlockEntityTickInvoker;",
+    "replacement": "import net.minecraft.world.chunk.BlockEntityTickInvoker;"
+  },
+  {
+    "original": "field_1322",
+    "replacement": "minY"
+  },
+  {
+    "original": "field_1325",
+    "replacement": "maxY"
+  },
+  {
+    "original": "field_1320",
+    "replacement": "maxX"
+  },
+  {
+    "original": "field_1323",
+    "replacement": "minX"
+  },
+  {
+    "original": "field_1324",
+    "replacement": "maxZ"
+  },
+  {
+    "original": "field_1321",
+    "replacement": "minZ"
+  },
+  {
+    "original": "method_22912",
+    "replacement": "vertex"
+  },
+  {
+    "original": "method_1350",
+    "replacement": "draw"
+  },
+  {
+    "original": "field_1773",
+    "replacement": "gameRenderer"
+  },
+  {
+    "original": "method_19418",
+    "replacement": "getCamera"
+  },
+  {
+    "original": "field_1772",
+    "replacement": "textRenderer"
+  },
+  {
+    "original": "method_17782",
+    "replacement": "getEntity"
+  },
+  {
+    "original": "method_5767",
+    "replacement": "isInvisible"
+  },
+  {
+    "original": "class_1747",
+    "replacement": "BlockItem"
+  },
+  {
+    "original": "method_2966",
+    "replacement": "getProfile"
+  },
+  {
+    "original": "class_5529",
+    "replacement": "RemovalReason"
+  },
+  {
+    "original": "field_26999",
+    "replacement": "DISCARDED"
+  },
+  {
+    "original": "method_5650",
+    "replacement": "remove"
+  },
+  {
+    "original": "import net.minecraft.BlockItem;",
+    "replacement": "import net.minecraft.item.BlockItem;"
+  },
+  {
+    "original": "method_6079",
+    "replacement": "getOffHandStack"
+  },
+  {
+    "original": "field_8287",
+    "replacement": "EXPERIENCE_BOTTLE"
+  },
+  {
+    "original": "method_23665",
+    "replacement": "isAccepted"
+  },
+  {
+    "original": "method_23666",
+    "replacement": "shouldSwingHand"
+  },
+  {
+    "original": "field_5808",
+    "replacement": "MAIN_HAND"
+  },
+  {
+    "original": "method_2919",
+    "replacement": "interactItem"
+  },
+  {
+    "original": "method_6104",
+    "replacement": "swingHand"
+  },
+  {
+    "original": "field_8634",
+    "replacement": "ENDER_PEARL"
+  },
+  {
+    "original": "field_1832",
+    "replacement": "sneakKey"
+  },
+  {
+    "original": "field_1867",
+    "replacement": "sprintKey"
+  },
+  {
+    "original": "method_23481",
+    "replacement": "setPressed"
+  },
+  {
+    "original": "method_1009",
+    "replacement": "expand"
+  },
+  {
+    "original": "method_15393",
+    "replacement": "wrapDegrees"
+  },
+  {
+    "original": "method_20812",
+    "replacement": "getBlockCollisions"
+  },
+  {
+    "original": "field_1903",
+    "replacement": "jumpKey"
+  },
+  {
+    "original": "method_1436",
+    "replacement": "wasPressed"
+  },
+  {
+    "original": "method_4490",
+    "replacement": "getHandle"
+  },
+  {
+    "original": "class_1542",
+    "replacement": "ItemEntity"
+  },
+  {
+    "original": "class_1694",
+    "replacement": "ChestMinecartEntity"
+  },
+  {
+    "original": "class_1700",
+    "replacement": "HopperMinecartEntity"
+  },
+  {
+    "original": "class_2601",
+    "replacement": "DispenserBlockEntity"
+  },
+  {
+    "original": "class_2605",
+    "replacement": "EnchantingTableBlock"
+  },
+  {
+    "original": "class_2614",
+    "replacement": "HopperBlockEntity"
+  },
+  {
+    "original": "class_3719",
+    "replacement": "BarrelBlock"
+  },
+  {
+    "original": "class_2636",
+    "replacement": "MobSpawnerBlock"
+  },
+  {
+    "original": "class_2646",
+    "replacement": "TrappedChestBlockEntity"
+  },
+  {
+    "original": "import net.minecraft.TrappedChestBlockEntity;",
+    "replacement": "import net.minecraft.block.entity.TrappedChestBlockEntity;"
+  },
+  {
+    "original": "class_2595",
+    "replacement": "ChestBlockEntity"
+  },
+  {
+    "original": "import net.minecraft.ChestBlockEntity;",
+    "replacement": "import net.minecraft.block.entity.ChestBlockEntity;"
+  },
+  {
+    "original": "class_2611",
+    "replacement": "EnderChestBlockEntity"
+  },
+  {
+    "original": "import net.minecraft.EnderChestBlockEntity;",
+    "replacement": "import net.minecraft.block.entity.EnderChestBlockEntity;"
+  },
+  {
+    "original": "class_2627",
+    "replacement": "ShulkerBoxBlockEntity"
+  },
+  {
+    "original": "import net.minecraft.ShulkerBoxBlockEntity;",
+    "replacement": "import net.minecraft.block.entity.ShulkerBoxBlockEntity;"
+  },
+  {
+    "original": "class_3866",
+    "replacement": "FurnanceBlock"
+  },
+  {
+    "original": "class_7264",
+    "replacement": "ChestBoat"
+  },
+  {
+    "original": "\nimport net.minecraft.ItemEntity;",
+    "replacement": "import net.minecraft.entity.ItemEntity;"
+  },
+  {
+    "original": "class_1291",
+    "replacement": "StatusEffect"
+  },
+  {
+    "original": "class_1293",
+    "replacement": "StatusEffectInstance"
+  },
+  {
+    "original": "class_1294",
+    "replacement": "StatusEffects"
+  },
+  {
+    "original": "class_1844",
+    "replacement": "PotionUtil"
+  },
+  {
+    "original": "method_5579",
+    "replacement": "getEffectType"
+  },
+  {
+    "original": "method_8067",
+    "replacement": "getPotionEffects"
+  },
+  {
+    "original": "method_15374",
+    "replacement": "sin"
+  },
+  {
+    "original": "method_19329",
+    "replacement": "getPitch"
+  },
+  {
+    "original": "method_19326",
+    "replacement": "getPos"
+  },
+  {
+    "original": "method_22907",
+    "replacement": "multiply"
+  },
+  {
+    "original": "method_22904",
+    "replacement": "translate"
+  },
+  {
+    "original": "method_19330",
+    "replacement": "getYaw"
+  },
+  {
+    "original": "class_2374",
+    "replacement": "Position"
+  },
+  {
+    "original": "class_308",
+    "replacement": "DiffuseLighting"
+  },
+  {
+    "original": "field_22790",
+    "replacement": "height"
+  },
+  {
+    "original": "method_31975",
+    "replacement": "getBlockEntityRenderDispatcher"
+  },
+  {
+    "original": "class_7833",
+    "replacement": "RotationAxis"
+  },
+  {
+    "original": "method_1336",
+    "replacement": "color"
+  },
+  {
+    "original": "class_4588",
+    "replacement": "VertexConsumer"
+  },
+  {
+    "original": "method_1020",
+    "replacement": "subtract"
+  },
+  {
+    "original": "method_22991",
+    "replacement": "immediate"
+  },
+  {
+    "original": "method_22993",
+    "replacement": "draw"
+  },
+  {
+    "original": "method_34535",
+    "replacement": "getRenderTypeLinesProgram"
+  },
+  {
+    "original": "field_40714",
+    "replacement": "POSITIVE_X"
+  },
+  {
+    "original": "field_40716",
+    "replacement": "POSITIVE_Y"
+  },
+  {
+    "original": "method_23763",
+    "replacement": "normal"
+  },
+  {
+    "original": "method_39415",
+    "replacement": "color"
+  },
+  {
+    "original": "field_4344",
+    "replacement": "camera"
+  },
+  {
+    "original": "class_291",
+    "replacement": "VertexBuffer"
+  },
+  {
+    "original": "field_1353",
+    "replacement": "ZERO"
+  },
+  {
+    "original": "class_4598",
+    "replacement": "Immediate"
+  },
+  {
+    "original": "method_23762",
+    "replacement": "getNormalMatrix"
+  },
+  {
+    "original": "method_34540",
+    "replacement": "getPositionColorProgram"
+  },
+  {
+    "original": "method_17681",
+    "replacement": "getWidth"
+  },
+  {
+    "original": "method_11016",
+    "replacement": "getPos"
+  },
+  {
+    "original": "method_34539",
+    "replacement": "getPositionProgram"
+  },
+  {
+    "original": "method_17682",
+    "replacement": "getHeight"
+  },
+  {
+    "original": "field_6014",
+    "replacement": "prevX"
+  },
+  {
+    "original": "method_19328",
+    "replacement": "getBlockPos"
+  },
+  {
+    "original": "field_6036",
+    "replacement": "prevY"
+  },
+  {
+    "original": "method_7960",
+    "replacement": "isEmpty"
+  },
+  {
+    "original": "method_24211",
+    "replacement": "enableGuiDepthLighting"
+  },
+  {
+    "original": "method_51427",
+    "replacement": "drawItem"
+  },
+  {
+    "original": "method_51433",
+    "replacement": "drawText"
+  },
+  {
+    "original": "method_24210",
+    "replacement": "disableGuiDepthLighting"
+  },
+  {
+    "original": "method_1352",
+    "replacement": "upload"
+  },
+  {
+    "original": "method_1353",
+    "replacement": "bind"
+  },
+  {
+    "original": "method_1354",
+    "replacement": "unbind"
+  },
+  {
+    "original": "method_49638",
+    "replacement": "ofFloored"
+  },
+  {
+    "original": "field_10980",
+    "replacement": "ORIGIN"
+  },
+  {
+    "original": "field_1576",
+    "replacement": "POSITION_COLOR"
+  },
+  {
+    "original": "field_1592",
+    "replacement": "POSITION"
+  },
+  {
+    "original": "field_29337",
+    "replacement": "LINES"
+  },
+  {
+    "original": "field_27377",
+    "replacement": "LINES"
+  },
+  {
+    "original": "field_5969",
+    "replacement": "prevZ"
+  },
+  {
+    "original": "field_27382",
+    "replacement": "QUADS"
+  },
+  {
+    "original": "field_10219",
+    "replacement": "GRASS_BLOCK"
+  },
+  {
+    "original": "field_29344",
+    "replacement": "DEBUG_LINES"
+  },
+  {
+    "original": "field_27381",
+    "replacement": "TRIANGLE_FAN"
+  },
+  {
+    "original": "method_1573",
+    "replacement": "forcesUnicodeFont"
+  },
+  {
+    "original": "method_4489",
+    "replacement": "getFramebufferWidth"
+  },
+  {
+    "original": "method_4506",
+    "replacement": "getFramebufferHeight"
+  },
+  {
+    "original": "method_4476",
+    "replacement": "calculateScaleFactor"
+  },
+  {
+    "original": "field_1719",
+    "replacement": "cameraEntity"
+  },
+  {
+    "original": "method_30950",
+    "replacement": "getLerpedPos"
+  },
+  {
+    "original": "method_1022",
+    "replacement": "distanceTo"
+  },
+  {
+    "original": "field_10540",
+    "replacement": "OBSIDIAN"
+  },
+  {
+    "original": "field_9987",
+    "replacement": "BEDROCK"
+  },
+  {
+    "original": "class_490",
+    "replacement": "InventoryScreen"
+  },
+  {
+    "original": "method_34266",
+    "replacement": "getIndex"
+  },
+  {
+    "original": "class_1713",
+    "replacement": "SlotActionType"
+  },
+  {
+    "original": "class_1723",
+    "replacement": "PlayerScreenHandler"
+  },
+  {
+    "original": "field_7547",
+    "replacement": "main"
+  },
+  {
+    "original": "field_7795",
+    "replacement": "THROW"
+  },
+  {
+    "original": "method_2906",
+    "replacement": "clickSlot"
+  },
+  {
+    "original": "method_17577",
+    "replacement": "getScreenHandler"
+  },
+  {
+    "original": "field_7763",
+    "replacement": "syncId"
+  },
+  {
+    "original": "method_18861",
+    "replacement": "count"
+  },
+  {
+    "original": "method_7371",
+    "replacement": "indexOf"
+  },
+  {
+    "original": "field_7512",
+    "replacement": "currentScreenHandler"
+  },
+  {
+    "original": "field_7794",
+    "replacement": "QUICK_MOVE"
+  },
+  {
+    "original": "field_7791",
+    "replacement": "SWAP"
+  },
+  {
+    "original": "class_1267",
+    "replacement": "Difficulty"
+  },
+  {
+    "original": "class_1280",
+    "replacement": "DamageUtil"
+  },
+  {
+    "original": "class_1282",
+    "replacement": "DamageSource"
+  },
+  {
+    "original": "class_1887",
+    "replacement": "Enchantment"
+  },
+  {
+    "original": "class_1890",
+    "replacement": "EnchantmentHelper"
+  },
+  {
+    "original": "class_1893",
+    "replacement": "Enchantments"
+  },
+  {
+    "original": "class_3959",
+    "replacement": "RaycastContext"
+  },
+  {
+    "original": "class_5134",
+    "replacement": "EntityAttributes"
+  },
+  {
+    "original": "method_18798",
+    "replacement": "getVelocity"
+  },
+  {
+    "original": "method_5578",
+    "replacement": "getAmplifier"
+  },
+  {
+    "original": "method_17747",
+    "replacement": "getEnd"
+  },
+  {
+    "original": "method_17744",
+    "replacement": "raycast"
+  },
+  {
+    "original": "method_17750",
+    "replacement": "getStart"
+  },
+  {
+    "original": "method_17778",
+    "replacement": "createMissed"
+  },
+  {
+    "original": "method_9520",
+    "replacement": "getBlastResistance"
+  },
+  {
+    "original": "method_9564",
+    "replacement": "getDefaultState"
+  },
+  {
+    "original": "method_17745",
+    "replacement": "raycastBlock"
+  },
+  {
+    "original": "method_17748",
+    "replacement": "getBlockShape"
+  },
+  {
+    "original": "method_1092",
+    "replacement": "raycast"
+  },
+  {
+    "original": "method_17784",
+    "replacement": "getPos"
+  },
+  {
+    "original": "method_10142",
+    "replacement": "getFacing"
+  },
+  {
+    "original": "method_1025",
+    "replacement": "squaredDistanceTo"
+  },
+  {
+    "original": "field_10124",
+    "replacement": "AIR"
+  },
+  {
+    "original": "method_6059",
+    "replacement": "hasStatusEffect"
+  },
+  {
+    "original": "method_48963",
+    "replacement": "getDamageSources"
+  },
+  {
+    "original": "method_8219",
+    "replacement": "getProtectionAmount"
+  },
+  {
+    "original": "method_5661",
+    "replacement": "getArmorItems"
+  },
+  {
+    "original": "method_8407",
+    "replacement": "getDifficulty"
+  },
+  {
+    "original": "method_8650",
+    "replacement": "removeBlock"
+  },
+  {
+    "original": "method_8651",
+    "replacement": "breakBlock"
+  },
+  {
+    "original": "method_31549",
+    "replacement": "getAbilities"
+  },
+  {
+    "original": "method_6096",
+    "replacement": "getArmor"
+  },
+  {
+    "original": "method_5707",
+    "replacement": "squaredDistanceTo"
+  },
+  {
+    "original": "method_17752",
+    "replacement": "getExposure"
+  },
+  {
+    "original": "method_6030",
+    "replacement": "getActiveItem"
+  },
+  {
+    "original": "method_5496",
+    "replacement": "getDamageLeft"
+  },
+  {
+    "original": "class_3960",
+    "replacement": "ShapeType"
+  },
+  {
+    "original": "field_7477",
+    "replacement": "creativeMode"
+  },
+  {
+    "original": "field_8288",
+    "replacement": "TOTEM_OF_UNDYING"
+  },
+  {
+    "original": "field_27070",
+    "replacement": "SPYGLASS"
+  },
+  {
+    "original": "field_8069",
+    "replacement": "TNT_MINECART"
+  },
+  {
+    "original": "field_8725",
+    "replacement": "REDSTONE"
+  },
+  {
+    "original": "field_22022",
+    "replacement": "NETHERITE_SWORD"
+  },
+  {
+    "original": "field_8802",
+    "replacement": "DIAMOND_SWORD"
+  },
+  {
+    "original": "field_8371",
+    "replacement": "IRON_SWORD"
+  },
+  {
+    "original": "field_8091",
+    "replacement": "WOODEN_SWORD"
+  },
+  {
+    "original": "field_8845",
+    "replacement": "GOLDEN_SWORD"
+  },
+  {
+    "original": "field_8528",
+    "replacement": "STONE_SWORD"
+  },
+  {
+    "original": "method_7921",
+    "replacement": "getEnchantments"
+  },
+  {
+    "original": "field_5907",
+    "replacement": "RESISTANCE"
+  },
+  {
+    "original": "method_8501",
+    "replacement": "setBlockState"
+  },
+  {
+    "original": "method_6112",
+    "replacement": "getStatusEffect"
+  },
+  {
+    "original": "method_6088",
+    "replacement": "getActiveStatusEffects"
+  },
+  {
+    "original": "method_8222",
+    "replacement": "get"
+  },
+  {
+    "original": "field_5910",
+    "replacement": "STRENGTH"
+  },
+  {
+    "original": "class_242",
+    "replacement": "FluidHandling"
+  },
+  {
+    "original": "method_48830",
+    "replacement": "generic"
+  },
+  {
+    "original": "method_48807",
+    "replacement": "explosion"
+  },
+  {
+    "original": "field_1348",
+    "replacement": "NONE"
+  },
+  {
+    "original": "method_5996",
+    "replacement": "getAttributeInstance"
+  },
+  {
+    "original": "method_6194",
+    "replacement": "getValue"
+  },
+  {
+    "original": "field_1347",
+    "replacement": "ANY"
+  },
+  {
+    "original": "field_9220",
+    "replacement": "CREATIVE"
+  },
+  {
+    "original": "field_17558",
+    "replacement": "COLLIDER"
+  },
+  {
+    "original": "field_23725",
+    "replacement": "GENERIC_ARMOR_TOUGHNESS"
+  },
+  {
+    "original": "field_18687",
+    "replacement": "DESTROY"
+  },
+  {
+    "original": "field_9118",
+    "replacement": "SHARPNESS"
+  },
+  {
+    "original": "field_5801",
+    "replacement": "PEACEFUL"
+  },
+  {
+    "original": "field_5805",
+    "replacement": "EASY"
+  },
+  {
+    "original": "field_5807",
+    "replacement": "HARD"
+  },
+  {
+    "original": "method_8225",
+    "replacement": "getLevel"
+  },
+  {
+    "original": "field_1333",
+    "replacement": "MISS"
+  },
+  {
+    "original": "method_33571",
+    "replacement": "getEyePos"
+  },
+  {
+    "original": "method_1019",
+    "replacement": "add"
+  },
+  {
+    "original": "field_1822",
+    "replacement": "inventoryKey"
+  },
+  {
+    "original": "field_8301",
+    "replacement": "END_CRYSTAL"
+  },
+  {
+    "original": "method_1014",
+    "replacement": "expand"
+  },
+  {
+    "original": "method_7261",
+    "replacement": "getAttackCooldownProgress"
+  },
+  {
+    "original": "field_8463",
+    "replacement": "GOLDEN_APPLE"
+  },
+  {
+    "original": "method_6039",
+    "replacement": "isBlocking"
+  },
+  {
+    "original": "field_1332",
+    "replacement": "BLOCK"
+  },
+  {
+    "original": "field_8281",
+    "replacement": "OBSIDIAN"
+  },
+  {
+    "original": "method_6065",
+    "replacement": "getAttacker"
+  },
+  {
+    "original": "method_5816",
+    "replacement": "isInsideWaterOrBubbleColumn"
+  },
+  {
+    "original": "method_5757",
+    "replacement": "isInsideWall"
+  },
+  {
+    "original": "method_5799",
+    "replacement": "isTouchingWater"
+  },
+  {
+    "original": "field_6254",
+    "replacement": "maxHurtTime"
+  },
+  {
+    "original": "field_6235",
+    "replacement": "hurtTime"
+  },
+  {
+    "original": "method_6043",
+    "replacement": "jump"
+  },
+  {
+    "original": "field_1692",
+    "replacement": "targetedEntity"
+  },
+  {
+    "original": "method_2918",
+    "replacement": "attackEntity"
+  },
+  {
+    "original": "field_8255",
+    "replacement": "SHIELD"
+  },
+  {
+    "original": "method_5858",
+    "replacement": "squaredDistanceTo"
+  },
+  {
+    "original": "method_8335",
+    "replacement": "getOtherEntities"
+  },
+  {
+    "original": "method_6983",
+    "replacement": "getStack"
+  },
+  {
+    "original": "field_8377",
+    "replacement": "DIAMOND_PICKAXE"
+  },
+  {
+    "original": "field_8805",
+    "replacement": "DIAMOND_HELMET"
+  },
+  {
+    "original": "field_8058",
+    "replacement": "DIAMOND_CHESTPLATE"
+  },
+  {
+    "original": "field_8348",
+    "replacement": "DIAMOND_LEGGINGS"
+  },
+  {
+    "original": "field_8285",
+    "replacement": "DIAMOND_BOOTS"
+  },
+  {
+    "original": "field_22024",
+    "replacement": "NETHERITE_PICKAXE"
+  },
+  {
+    "original": "field_22027",
+    "replacement": "NETHERITE_HELMET"
+  },
+  {
+    "original": "field_22028",
+    "replacement": "NETHERITE_CHESTPLATE"
+  },
+  {
+    "original": "field_22029",
+    "replacement": "NETHERITE_LEGGINGS"
+  },
+  {
+    "original": "field_22030",
+    "replacement": "NETHERITE_BOOTS"
+  },
+  {
+    "original": "field_8833",
+    "replacement": "ELYTRA"
+  },
+  {
+    "original": "class_2885",
+    "replacement": "PlayerInteractBlockC2SPacket"
+  },
+  {
+    "original": "field_1894",
+    "replacement": "forwardKey"
+  },
+  {
+    "original": "field_1881",
+    "replacement": "backKey"
+  },
+  {
+    "original": "field_1849",
+    "replacement": "rightKey"
+  },
+  {
+    "original": "field_1913",
+    "replacement": "leftKey"
+  },
+  {
+    "original": "method_5624",
+    "replacement": "isSprinting"
+  },
+  {
+    "original": "field_6017",
+    "replacement": "fallDistance"
+  },
+  {
+    "original": "field_8436",
+    "replacement": "SPLASH_POTION"
+  },
+  {
+    "original": "field_5915",
+    "replacement": "INSTANT_HEALTH"
+  },
+  {
+    "original": "field_2259",
+    "replacement": "fontStorages"
+  },
+  {
+    "original": "field_24255",
+    "replacement": "missingStorage"
+  },
+  {
+    "original": "field_24256",
+    "replacement": "idOverrides"
+  },
+  {
+    "original": "method_4502",
+    "replacement": "getScaledHeight"
+  },
+  {
+    "original": "method_4486",
+    "replacement": "getScaledWidth"
+  },
+  {
+    "original": "method_24515",
+    "replacement": "getBlockPos"
+  },
+  {
+    "original": "method_10069",
+    "replacement": "add"
+  },
+  {
+    "original": "method_994",
+    "replacement": "intersects"
+  },
+  {
+    "original": "import net.minecraft.Enchantment;",
+    "replacement": "\nimport net.minecraft.enchantment.Enchantment;"
+  },
+  {
+    "original": "class_6880",
+    "replacement": "RegistryEntry"
+  },
+  {
+    "original": "class_1304",
+    "replacement": "EquipmentSlot"
+  },
+  {
+    "original": "import net.minecraft.EquipmentSlot;",
+    "replacement": "\nimport net.minecraft.entity.EquipmentSlot;"
+  },
+  {
+    "original": "class_5321",
+    "replacement": "RegistryKey"
+  },
+  {
+    "original": "import net.minecraft.RegistryEntry;",
+    "replacement": "import net.minecraft.registry.entry.RegistryEntry;"
+  },
+  {
+    "original": "import net.minecraft.RegistryKey;",
+    "replacement": "import net.minecraft.registry.RegistryKey;"
+  },
+  {
+    "original": "method_6118",
+    "replacement": "getEquippedStack"
+  },
+  {
+    "original": "method_40225",
+    "replacement": "matchesKey"
+  },
+  {
+    "original": "method_58657",
+    "replacement": "getEnchantments"
+  },
+  {
+    "original": "method_57539",
+    "replacement": "getEnchantmentEntries"
+  },
+  {
+    "original": "class_1292",
+    "replacement": "StatusEffectUtil"
+  },
+  {
+    "original": "import net.minecraft.StatusEffectUtil;",
+    "replacement": "import net.minecraft.entity.effect.StatusEffectUtil;"
+  },
+  {
+    "original": "import net.minecraft.StatusEffects;",
+    "replacement": "import net.minecraft.entity.effect.StatusEffects;"
+  },
+  {
+    "original": "class_1683",
+    "replacement": "ExperienceBottleEntity"
+  },
+  {
+    "original": "import net.minecraft.ExperienceBottleEntity;",
+    "replacement": "import net.minecraft.entity.projectile.thrown.ExperienceBottleEntity;"
+  },
+  {
+    "original": "field_11036",
+    "replacement": "UP"
+  },
+  {
+    "original": "field_11033",
+    "replacement": "DOWN"
+  },
+  {
+    "original": "field_11034",
+    "replacement": "NORTH"
+  },
+  {
+    "original": "field_11035",
+    "replacement": "EAST"
+  },
+  {
+    "original": "field_11039",
+    "replacement": "SOUTH"
+  },
+  {
+    "original": "field_11043",
+    "replacement": "WEST"
+  },
+  {
+    "original": "field_9131",
+    "replacement": "EFFICIENCY"
+  },
+  {
+    "original": "field_9105",
+    "replacement": "AQUA_AFFINITY"
+  },
+  {
+    "original": "field_5901",
+    "replacement": "MINING_FATIGUE"
+  },
+  {
+    "original": "class_3486",
+    "replacement": "FluidTags"
+  },
+  {
+    "original": "method_29291",
+    "replacement": "isToolRequired"
+  },
+  {
+    "original": "method_26214",
+    "replacement": "getHardness"
+  },
+  {
+    "original": "method_5575",
+    "replacement": "getHasteAmplifier"
+  },
+  {
+    "original": "method_7924",
+    "replacement": "getMiningSpeedMultiplier"
+  },
+  {
+    "original": "method_5576",
+    "replacement": "hasHaste"
+  },
+  {
+    "original": "field_15517",
+    "replacement": "WATER"
+  },
+  {
+    "original": "import net.minecraft.Item;",
+    "replacement": "import net.minecraft.item.Item;"
+  },
+  {
+    "original": "import net.minecraft.PlayerScreenHandler;",
+    "replacement": "import net.minecraft.screen.PlayerScreenHandler;"
+  },
+  {
+    "original": "import net.minecraft.InventoryScreen;",
+    "replacement": "import net.minecraft.client.gui.screen.ingame.InventoryScreen;"
+  },
+  {
+    "original": "import net.minecraft.SlotActionType;",
+    "replacement": "import net.minecraft.screen.slot.SlotActionType;"
+  },
+  {
+    "original": "method_8389",
+    "replacement": "asItem"
+  },
+  {
+    "original": "import net.minecraft.Position;",
+    "replacement": "import net.minecraft.util.math.Position;"
+  },
+  {
+    "original": "method_49637",
+    "replacement": "ofFloored"
+  },
+  {
+    "original": "field_5982",
+    "replacement": "prevYaw"
+  },
+  {
+    "original": "field_3913",
+    "replacement": "input"
+  },
+  {
+    "original": "field_3905",
+    "replacement": "movementForward"
+  },
+  {
+    "original": "field_3907",
+    "replacement": "movementSideways"
+  },
+  {
+    "original": "method_60646",
+    "replacement": "getRenderTickCounter"
+  },
+  {
+    "original": "method_60637",
+    "replacement": "getTickDelta"
+  },
+  {
+    "original": "method_15362",
+    "replacement": "cos"
+  },
+  {
+    "original": "method_15350",
+    "replacement": "clamp"
+  },
+  {
+    "original": "method_15363",
+    "replacement": "clamp"
+  },
+  {
+    "original": "class_1303",
+    "replacement": "ExperienceOrbEntity"
+  },
+  {
+    "original": "net.minecraft.ExperienceOrbEntity",
+    "replacement": "net.minecraft.entity.ExperienceOrbEntity"
+  },
+  {
+    "original": "net.minecraft.PlayerEntity",
+    "replacement": "net.minecraft.entity.player.PlayerEntity"
+  },
+  {
+    "original": "net.minecraft.EntityType",
+    "replacement": "net.minecraft.entity.EntityType"
+  },
+  {
+    "original": "net.minecraft.PlayerActionC2SPacket",
+    "replacement": "net.minecraft.network.packet.c2s.play.PlayerActionC2SPacket"
+  },
+  {
+    "original": "method_7337",
+    "replacement": "isCreative"
+  },
+  {
+    "original": "method_31495",
+    "replacement": "isMergeable"
+  },
+  {
+    "original": "method_31497",
+    "replacement": "merge"
+  },
+  {
+    "original": "field_6162",
+    "replacement": "target"
+  },
+  {
+    "original": "field_12968",
+    "replacement": "START_DESTROY_BLOCK"
+  },
+  {
+    "original": "field_12971",
+    "replacement": "ABORT_DESTROY_BLOCK"
+  },
+  {
+    "original": "field_12973",
+    "replacement": "STOP_DESTROY_BLOCK"
+  },
+  {
+    "original": "field_12970",
+    "replacement": "DROP_ALL_ITEMS"
+  },
+  {
+    "original": "field_12975",
+    "replacement": "DROP_ITEM"
+  },
+  {
+    "original": "field_12974",
+    "replacement": "RELEASE_USE_ITEM"
+  },
+  {
+    "original": "field_12969",
+    "replacement": "SWAP_ITEM_WITH_OFFHAND"
+  },
+  {
+    "original": "method_7334",
+    "replacement": "getGameProfile"
+  },
+  {
+    "original": "method_2874",
+    "replacement": "getPlayerListEntry"
+  },
+  {
+    "original": "method_2959",
+    "replacement": "getLatency"
+  },
+  {
+    "original": "class_2535",
+    "replacement": "ClientConnection"
+  },
+  {
+    "original": "class_7648",
+    "replacement": "PacketCallbacks"
+  },
+  {
+    "original": "field_11062",
+    "replacement": "HORIZONTAL"
+  },
+  {
+    "original": "class_2598",
+    "replacement": "NetworkSide"
+  },
+  {
+    "original": "import net.minecraft.PacketCallbacks;",
+    "replacement": "import net.minecraft.network.PacketCallbacks;"
+  },
+  {
+    "original": "import net.minecraft.NetworkSide;",
+    "replacement": "import net.minecraft.network.NetworkSide;"
+  },
+  {
+    "original": "import net.minecraft.ClientConnection;",
+    "replacement": "import net.minecraft.network.ClientConnection;"
+  },
+  {
+    "original": "field_11942",
+    "replacement": "CLIENTBOUND"
+  },
+  {
+    "original": "method_41808",
+    "replacement": "getFov"
+  },
+  {
+    "original": "method_41748",
+    "replacement": "setValue"
+  },
+  {
+    "original": "method_25303",
+    "replacement": "drawTextWithShadow"
+  },
+  {
+    "original": "class_1109",
+    "replacement": "PositionedSoundInstance"
+  },
+  {
+    "original": "class_1113",
+    "replacement": "SoundInstance"
+  },
+  {
+    "original": "class_3417",
+    "replacement": "SoundEvents"
+  },
+  {
+    "original": "method_1483",
+    "replacement": "getSoundManager"
+  },
+  {
+    "original": "method_4873",
+    "replacement": "play"
+  },
+  {
+    "original": "method_47978",
+    "replacement": "master"
+  },
+  {
+    "original": "import net.minecraft.SoundInstance;",
+    "replacement": "import net.minecraft.client.sound.SoundInstance;"
+  },
+  {
+    "original": "import net.minecraft.PositionedSoundInstance;",
+    "replacement": "import net.minecraft.client.sound.PositionedSoundInstance;"
+  },
+  {
+    "original": "import net.minecraft.SoundEvents;",
+    "replacement": "import net.minecraft.sound.SoundEvents;"
+  },
+  {
+    "original": "field_15015",
+    "replacement": "UI_BUTTON_CLICK"
+  },
+  {
+    "original": "class_124",
+    "replacement": "Formatting"
+  },
+  {
+    "original": "import net.minecraft.Formatting;",
+    "replacement": "import net.minecraft.util.Formatting;"
+  },
+  {
+    "original": "field_1080",
+    "replacement": "GRAY"
+  },
+  {
+    "original": "method_25400",
+    "replacement": "charTyped"
+  },
+  {
+    "original": "method_25401",
+    "replacement": "mouseScrolled"
+  },
+  {
+    "original": "method_51421",
+    "replacement": "getScaledWindowWidth"
+  },
+  {
+    "original": "method_51443",
+    "replacement": "getScaledWindowHeight"
+  },
+  {
+    "original": "field_49643",
+    "replacement": "STORED_ENCHANTMENTS"
+  },
+  {
+    "original": "class_1703",
+    "replacement": "ScreenHandler"
+  },
+  {
+    "original": "field_8598",
+    "replacement": "ENCHANTED_BOOK"
+  },
+  {
+    "original": "field_1752",
+    "replacement": "itemUseCooldown"
+  },
+  {
+    "original": "class_2824",
+    "replacement": "PlayerInteractEntityC2SPacket"
+  },
+  {
+    "original": "class_5907",
+    "replacement": "InteractType"
+  },
+  {
+    "original": "field_12870",
+    "replacement": "entityId"
+  },
+  {
+    "original": "field_12871",
+    "replacement": "type"
+  },
+  {
+    "original": "class_5906",
+    "replacement": "InteractTypeHandler"
+  },
+  {
+    "original": "method_34211",
+    "replacement": "getType"
+  },
+  {
+    "original": "method_1548",
+    "replacement": "getSession"
+  },
+  {
+    "original": "class_636",
+    "replacement": "ClientPlayerInteractionManager"
+  },
+  {
+    "original": "import net.minecraft.ClientPlayerInteractionManager;",
+    "replacement": "import net.minecraft.client.network.ClientPlayerInteractionManager;"
+  },
+  {
+    "original": "class_922",
+    "replacement": "LivingEntityRenderer"
+  },
+  {
+    "original": "import net.minecraft.LivingEntityRenderer;",
+    "replacement": "import net.minecraft.client.render.entity.LivingEntityRenderer;"
+  },
+  {
+    "original": "method_1029",
+    "replacement": "normalize"
+  },
+  {
+    "original": "import net.minecraft.EndCrystalEntity;",
+    "replacement": "import net.minecraft.entity.decoration.EndCrystalEntity;"
+  },
+  {
+    "original": "import net.minecraft.VertexConsumerProvider;",
+    "replacement": "import net.minecraft.client.render.VertexConsumerProvider;"
+  },
+  {
+    "original": "method_1729",
+    "replacement": "draw"
+  },
+  {
+    "original": "class_5348",
+    "replacement": "StringVisitable"
+  },
+  {
+    "original": "import net.minecraft.StringVisitable;",
+    "replacement": "import net.minecraft.text.StringVisitable;\n"
+  },
+  {
+    "original": "class_1159",
+    "replacement": "Matrix4f"
+  },
+  {
+    "original": "method_8628",
+    "replacement": "canPlace"
+  },
+  {
+    "original": "class_3726",
+    "replacement": "ShapeContext"
+  },
+  {
+    "original": "field_10034",
+    "replacement": "CHEST"
+  },
+  {
+    "original": "field_10380",
+    "replacement": "TRAPPED_CHEST"
+  },
+  {
+    "original": "field_16328",
+    "replacement": "BARREL"
+  },
+  {
+    "original": "class_2480",
+    "replacement": "ShulkerBoxBlock"
+  },
+  {
+    "original": "field_5812",
+    "replacement": "SUCCESS"
+  },
+  {
+    "original": "method_10163",
+    "replacement": "getVector"
+  },
+  {
+    "original": "method_24954",
+    "replacement": "of"
+  },
+  {
+    "original": "method_1110",
+    "replacement": "isEmpty"
+  },
+  {
+    "original": "method_1077",
+    "replacement": "fullCube"
+  },
+  {
+    "original": "method_1021",
+    "replacement": "multiply"
+  },
+  {
+    "original": "field_10340",
+    "replacement": "STONE"
+  },
+  {
+    "original": "method_26207",
+    "replacement": "getMaterial"
+  },
+  {
+    "original": "method_15800",
+    "replacement": "isReplaceable"
+  },
+  {
+    "original": "import net.minecraft.ShapeContext;",
+    "replacement": "import net.minecraft.block.ShapeContext;"
+  },
+  {
+    "original": "import net.minecraft.ShulkerBoxBlock;",
+    "replacement": "\nimport net.minecraft.block.ShulkerBoxBlock;"
+  },
+  {
+    "original": "method_1031",
+    "replacement": "add"
+  },
+  {
+    "original": "import net.minecraft.PlayerInventory;",
+    "replacement": "import net.minecraft.entity.player.PlayerInventory;"
+  },
+  {
+    "original": "import net.minecraft.RaycastContext;",
+    "replacement": "import net.minecraft.world.RaycastContext;"
+  },
+  {
+    "original": "method_17742",
+    "replacement": "raycast"
+  },
+  {
+    "original": "class_5481",
+    "replacement": "OrderedText"
+  },
+  {
+    "original": "method_1728",
+    "replacement": "wrapLines"
+  },
+  {
+    "original": "method_22941",
+    "replacement": "draw"
+  },
+  {
+    "original": "import net.minecraft.OrderedText;",
+    "replacement": "import net.minecraft.text.OrderedText;"
+  },
+  {
+    "original": "import net.minecraft.DamageSource;",
+    "replacement": "import net.minecraft.entity.damage.DamageSource;"
+  },
+  {
+    "original": "import net.minecraft.GameMode;",
+    "replacement": "import net.minecraft.world.GameMode;"
+  },
+  {
+    "original": "import net.minecraft.Enchantments;",
+    "replacement": "import net.minecraft.enchantment.Enchantments;"
+  },
+  {
+    "original": "import net.minecraft.EnchantmentHelper;",
+    "replacement": "import net.minecraft.enchantment.EnchantmentHelper;"
+  },
+  {
+    "original": "import net.minecraft.DamageUtil;",
+    "replacement": "import net.minecraft.entity.DamageUtil;"
+  },
+  {
+    "original": "import net.minecraft.Difficulty;",
+    "replacement": "import net.minecraft.entity.DamageUtil;"
+  },
+  {
+    "original": "import net.minecraft.EntityAttributes;",
+    "replacement": "import net.minecraft.entity.attribute.EntityAttributes;"
+  },
+  {
+    "original": " import net.minecraft.PlayerListEntry;",
+    "replacement": "import net.minecraft.client.network.PlayerListEntry;"
+  },
+  {
+    "original": "field_9219",
+    "replacement": "SPECTATOR"
+  },
+  {
+    "original": "import net.minecraft.Matrix4f;",
+    "replacement": "import net.minecraft.util.math.Matrix4f;"
+  },
+  {
+    "original": "method_1480",
+    "replacement": "getItemRenderer"
+  },
+  {
+    "original": "method_1727",
+    "replacement": "getWidth"
+  },
+  {
+    "original": "method_1720",
+    "replacement": "drawWithShadow"
+  },
+  {
+    "original": "method_4010",
+    "replacement": "renderGuiItemIcon"
+  },
+  {
+    "original": "method_4022",
+    "replacement": "renderGuiItemOverlay"
+  },
+  {
+    "original": "import net.minecraft.PotionUtil;",
+    "replacement": "import net.minecraft.potion.PotionUtil;"
+  },
+  {
+    "original": "class_1828",
+    "replacement": "SplashPotionItem"
+  },
+  {
+    "original": "import net.minecraft.SplashPotionItem;",
+    "replacement": "import net.minecraft.item.SplashPotionItem;"
+  },
+  {
+    "original": "import net.minecraft.StatusEffect;",
+    "replacement": "import net.minecraft.entity.effect.StatusEffect;"
+  },
+  {
+    "original": "import net.minecraft.StatusEffectInstance;",
+    "replacement": "import net.minecraft.entity.effect.StatusEffectInstance;"
+  },
+  {
+    "original": "method_5569",
+    "replacement": "byRawId"
+  },
+  {
+    "original": "method_8063",
+    "replacement": "getPotion"
+  },
+  {
+    "original": "method_8049",
+    "replacement": "getEffects"
+  },
+  {
+    "original": "method_7947",
+    "replacement": "getCount"
+  },
+  {
+    "original": "method_27852",
+    "replacement": "isOf"
+  },
+  {
+    "original": "method_25403",
+    "replacement": "mouseDragged"
+  },
+  {
+    "original": "method_25300",
+    "replacement": "drawCenteredTextWithShadow"
+  },
+  {
+    "original": "method_25420",
+    "replacement": "renderBackground"
+  },
+  {
+    "original": "field_2787",
+    "replacement": "focusedSlot"
+  },
+  {
+    "original": "class_1621",
+    "replacement": "SlimeEntity"
+  },
+  {
+    "original": "import net.minecraft.SlimeEntity;",
+    "replacement": "import net.minecraft.entity.mob.SlimeEntity;"
+  },
+  {
+    "original": "class_1829",
+    "replacement": "SwordItem"
+  },
+  {
+    "original": "import net.minecraft.SwordItem;",
+    "replacement": "import net.minecraft.item.SwordItem;"
+  },
+  {	
+    "original": "import net.minecraft.ScreenHandler;",
+    "replacement": "import net.minecraft.screen.ScreenHandler;"
+  },
+  {
+    "original": "field_17559",
+    "replacement": "OUTLINE"
+  },
+  {
+    "original": "method_44096",
+    "replacement": "sendChatMessage"
+  },  {
+    "original": "field_6250",
+    "replacement": "forwardSpeed"
+  },
+  {
+    "original": "field_6212",
+    "replacement": "sidewaysSpeed"
+  },
+  {
+    "original": "method_7611",
+    "replacement": "getSlot"
+  },
+  {
+    "original": "field_8162",
+    "replacement": "AIR"
+  },
+  {
+    "original": "field_7544",
+    "replacement": "offHand"
+  },
+  {
+    "original": "field_21466",
+    "replacement": "CONSUME"
+  },
+  {
+    "original": "method_24518",
+    "replacement": "isHolding"
+  },
+  {
+    "original": "field_10167",
+    "replacement": "RAIL"
+  },
+  {
+    "original": "method_5820",
+    "replacement": "getEntityName"
+  },
+  {
+    "original": "class_1160",
+    "replacement": "Vec3f"
+  },
+  {
+    "original": "import net.minecraft.Vec3f;",
+    "replacement": "\nimport net.minecraft.util.math.Vec3f;"
+  },
+  {
+    "original": "method_23214",
+    "replacement": "getDegreesQuaternion"
+  },
+  {
+    "original": "field_20705",
+    "replacement": "POSITIVE_Y"
+  },
+  {
+    "original": "field_20703",
+    "replacement": "POSITIVE_X"
+  },
+  {
+    "original": "field_20707",
+    "replacement": "POSITIVE_Z"
+  },
+  {
+    "original": "field_5810",
+    "replacement": "OFF_HAND"
+  },
+  {
+    "original": "method_3137",
+    "replacement": "closeScreen"
+  },
+  {
+    "original": "class_2724",
+    "replacement": "PlayerRespawnS2CPacket"
+  },
+  {
+    "original": "class_2708",
+    "replacement": "PlayerPositionLookS2CPacket"
+  },
+  {
+    "original": "import net.minecraft.PlayerRespawnS2CPacket;",
+    "replacement": "import net.minecraft.network.packet.s2c.play.PlayerRespawnS2CPacket;"
+  },
+  {
+    "original": "import net.minecraft.PlayerPositionLookS2CPacket;",
+    "replacement": "import net.minecraft.network.packet.s2c.play.PlayerPositionLookS2CPacket;"
+  },
+  {
+    "original": "method_8469",
+    "replacement": "getEntityById"
+  },
+  {
+    "original": "field_26998",
+    "replacement": "KILLED"
+  },
+  {
+    "original": "class_898",
+    "replacement": "EntityRenderDispatcher"
+  },
+  {
+    "original": "import net.minecraft.EntityRenderDispatcher;",
+    "replacement": "import net.minecraft.client.render.entity.EntityRenderDispatcher;\n"
+  },
+  {
+    "original": "class_4581",
+    "replacement": "Matrix3f"
+  },
+  {
+    "original": "comp_1626",
+    "replacement": "texture"
+  },
+  {
+    "original": "comp_349",
+    "replacement": "value"
+  },
+  {
+    "original": "class_2903",
+    "replacement": "Type"
+  },
+  {
+    "original": "class_2857",
+    "replacement": "Status"
+  },
+  {
+    "original": "import net.minecraft.Matrix3f;",
+    "replacement": "import net.minecraft.util.math.Matrix3f;"
+  },
+  {
+    "original": "class_7532",
+    "replacement": "PlayerSkinDrawer"
+  },
+  {
+    "original": "class_5908",
+    "replacement": "Handler"
+  },
+  {
+    "original": "import net.minecraft.PlayerSkinDrawer;",
+    "replacement": "import net.minecraft.client.gui.PlayerSkinDrawer;"
+  },
+  {
+    "original": "class_759",
+    "replacement": "HeldItemRenderer"
+  },
+  {
+    "original": "import net.minecraft.HeldItemRenderer;",
+    "replacement": "import net.minecraft.client.render.item.HeldItemRenderer;"
+  },
+  {
+    "original": "method_1727",
+    "replacement": "getWidth"
+  },
+  {
+    "original": "method_1713",
+    "replacement": "getWrappedLinesHeight"
+  },
+  {
+    "original": "method_24953",
+    "replacement": "ofCenter"
+  },
+  {
+    "original": "method_10081",
+    "replacement": "add"
+  },
+  {
+    "original": "field_1705",
+    "replacement": "inGameHud"
+  },
+  {
+    "original": "method_1743",
+    "replacement": "getChatHud"
+  },
+  {
+    "original": "method_1812",
+    "replacement": "addMessage"
+  },
+  {
+    "original": "method_5526",
+    "replacement": "getSource"
+  },
+  {
+    "original": "method_27852",
+    "replacement": "isOf"
+  },
+  {
+    "original": "method_34541",
+    "replacement": "getPositionColorTexShader"
+  },
+  {
+    "original": "field_20887",
+    "replacement": "POSITION_COLOR_TEXTURE"
+  },
+  {
+    "original": "method_4624",
+    "replacement": "getGlId"
+  },
+  {
+    "original": "field_1703",
+    "replacement": "IS_SYSTEM_MAC"
+  },
+  {
+    "original": "field_22025",
+    "replacement": "NETHERITE_AXE"
+  },
+  {
+    "original": "field_8556",
+    "replacement": "DIAMOND_AXE"
+  },
+  {
+    "original": "field_8825",
+    "replacement": "GOLDEN_AXE"
+  },
+  {
+    "original": "field_8475",
+    "replacement": "IRON_AXE"
+  },
+  {
+    "original": "field_8062",
+    "replacement": "STONE_AXE"
+  },
+  {
+    "original": "field_8406",
+    "replacement": "WOODEN_AXE"
+  },
+  {
+    "original": "import net.minecraft.VertexBuffer;",
+    "replacement": "import net.minecraft.client.gl.VertexBuffer;"
+  },
+  {
+    "original": "import net.minecraft.VertexConsumer;",
+    "replacement": "import net.minecraft.client.render.VertexConsumer;\n"
+  },
+  {
+    "original": "import net.minecraft.RotationAxis;\n",
+    "replacement": "import net.minecraft.util.math.RotationAxis;\n"
+  },
+  {
+    "original": "import net.minecraft.DiffuseLighting;\n",
+    "replacement": "import net.minecraft.client.render.DiffuseLighting;\n"
+  },
+  {
+    "original": "import net.minecraft.ChunkPos;",
+    "replacement": "import net.minecraft.util.math.ChunkPos;\n"
+  },
+  {
+    "original": "import net.minecraft.CreativeInventoryActionC2SPacket;",
+    "replacement": "import net.minecraft.network.packet.c2s.play.CreativeInventoryActionC2SPacket;\n"
+  },
+  {
+    "original": "import net.minecraft.PlayerMoveC2SPacket;",
+    "replacement": "import net.minecraft.network.packet.c2s.play.PlayerMoveC2SPacket;\n"
+  },
+  {
+    "original": "import net.minecraft.ShulkerBulletEntity;",
+    "replacement": "import net.minecraft.entity.projectile.ShulkerBulletEntity;\n"
+  },
+  {
+    "original": "import net.minecraft.ChunkSectionPos;",
+    "replacement": "import net.minecraft.util.math.ChunkSectionPos;\n"
+  },
+  {
+    "original": "class_2637",
+    "replacement": "ChunkDeltaUpdateS2CPacket"
+  },
+  {
+    "original": "method_10062",
+    "replacement": "toImmutable"
+  },
+  {
+    "original": "method_8326",
+    "replacement": "getStartX"
+  },
+  {
+    "original": "method_8327",
+    "replacement": "getEndX"
+  },
+  {
+    "original": "method_8328",
+    "replacement": "getStartZ"
+  },
+  {
+    "original": "method_8329",
+    "replacement": "getEndZ"
+  },
+  {
+    "original": "method_31600",
+    "replacement": "getTopY"
+  },
+  {
+    "original": "import net.minecraft.ChunkDeltaUpdateS2CPacket;",
+    "replacement": "import net.minecraft.network.packet.s2c.play.ChunkDeltaUpdateS2CPacket;"
+  },
+  {
+    "original": "field_10571",
+    "replacement": "GOLD_ORE"
+  },
+  {
+    "original": "field_10212",
+    "replacement": "IRON_ORE"
+  },
+  {
+    "original": "field_10442",
+    "replacement": "DIAMOND_ORE"
+  },
+  {
+    "original": "field_29029",
+    "replacement": "DEEPSLATE_DIAMOND_ORE"
+  },
+  {
+    "original": "field_10080",
+    "replacement": "REDSTONE_ORE"
+  },
+  {
+    "original": "field_29030",
+    "replacement": "DEEPSLATE_REDSTONE_ORE"
+  },
+  {
+    "original": "field_10090",
+    "replacement": "LAPIS_ORE"
+  },
+  {
+    "original": "field_29028",
+    "replacement": "DEEPSLATE_LAPIS_ORE"
+  },
+  {
+    "original": "field_10013",
+    "replacement": "EMERALD_ORE"
+  },
+  {
+    "original": "field_10418",
+    "replacement": "COAL_ORE"
+  },
+  {
+    "original": "field_29219",
+    "replacement": "DEEPSLATE_COAL_ORE"
+  },
+  {
+    "original": "field_22109",
+    "replacement": "ANCIENT_DEBRIS"
+  },
+  {
+    "original": "field_10213",
+    "replacement": "NETHER_QUARTZ_ORE"
+  },
+  {
+    "original": "import net.minecraft.LightmapTextureManager;",
+    "replacement": "import net.minecraft.client.render.LightmapTextureManager;"
+  },
+  {
+    "original": "class_1642",
+    "replacement": "ZombieEntity"
+  },
+  {
+    "original": "import net.minecraft.ZombieEntity;",
+    "replacement": "import net.minecraft.entity.mob.ZombieEntity;"
+  },
+  {
+    "original": "method_5836",
+    "replacement": "getCameraPosVec"
+  },
+  {
+    "original": "method_5828",
+    "replacement": "getRotationVec"
+  },
+  {
+    "original": "method_18805",
+    "replacement": "multiply"
+  },
+  {
+    "original": "field_10343",
+    "replacement": "COBWEB"
+  },
+  {
+    "original": "method_5715",
+    "replacement": "isSneaking"
+  },
+  {
+    "original": "method_5728",
+    "replacement": "setSprinting"
+  },
+  {
+    "original": "class_312",
+    "replacement": "Mouse"
+  },
+  {
+    "original": "import net.minecraft.Mouse;",
+    "replacement": "import net.minecraft.client.Mouse;\n"
+  },
+  {
+    "original": "import net.minecraft.PlayerInteractEntityC2SPacket;",
+    "replacement": "import net.minecraft.network.packet.c2s.play.PlayerInteractEntityC2SPacket;\n"
+  },
+  {
+    "original": "class_5944",
+    "replacement": "ShaderProgram"
+  },
+  {
+    "original": "import net.minecraft.ShaderProgram;",
+    "replacement": "import net.minecraft.client.gl.ShaderProgram;\n"
+  },
+  {
+    "original": "method_1090",
+    "replacement": "getBoundingBoxes"
+  },
+  {
+    "original": "method_25296",
+    "replacement": "fillGradient"
+  },
+  {
+    "original": "method_47599",
+    "replacement": "getCurrentFps"
+  },
+  {
+    "original": "method_7357",
+    "replacement": "getItemCooldownManager"
+  },
+  {
+    "original": "method_1488",
+    "replacement": "getTickDelta"
+  },
+  {
+    "original": "method_7905",
+    "replacement": "getCooldownProgress"
+  },
+  {
+    "original": "method_15349",
+    "replacement": "atan2"
+  },
+  {
+    "original": "method_18376",
+    "replacement": "getPose"
+  },
+  {
+    "original": "method_18381",
+    "replacement": "getEyeHeight"
+  },
+  {
+    "original": "method_5705",
+    "replacement": "getYaw"
+  },
+  {
+    "original": "method_5695",
+    "replacement": "getPitch"
+  },
+  {
+    "original": "field_6004",
+    "replacement": "prevPitch"
+  },
+  {
+    "original": "import net.minecraft.PlayerInteractBlockC2SPacket;",
+    "replacement": "import net.minecraft.network.packet.c2s.play.PlayerInteractBlockC2SPacket;\n"
+  },
+  {
+    "original": "method_15369",
+    "replacement": "hsvToRgb"
+  },
+  {
+    "original": "method_1676",
+    "replacement": "getUsername"
+  },
+  {
+    "original": "field_5869",
+    "replacement": "GENERIC"
+  },
+  {
+    "original": "method_5531",
+    "replacement": "explosion"
+  },
+  {
+    "original": "method_18806",
+    "replacement": "multiply"
+  },
+  {
+    "original": "method_22673",
+    "replacement": "copy"
+  },
+  {
+    "original": "method_27521",
+    "replacement": "draw"
+  },
+  {
+    "original": "field_1866",
+    "replacement": "debugEnabled"
+  },
+  {
+    "original": "class_745",
+    "replacement": "OtherClientPlayerEntity"
+  },
+  {
+    "original": "import net.minecraft.OtherClientPlayerEntity;",
+    "replacement": "import net.minecraft.client.network.OtherClientPlayerEntity;\n"
+  },
+  {
+    "original": "class_5223",
+    "replacement": "TextVisitFactory"
+  },
+  {
+    "original": "import net.minecraft.TextVisitFactory;",
+    "replacement": "import net.minecraft.client.font.TextVisitFactory;\n"
+  },
+  {
+    "original": "field_22789",
+    "replacement": "width"
+  },
+  {
+    "original": "method_34542",
+    "replacement": "getPositionTexShader"
+  },
+  {
+    "original": "field_7790",
+    "replacement": "PICKUP"
+  },
+  {
+    "original": "class_485",
+    "replacement": "AbstractInventoryScreen"
+  },
+  {
+    "original": "import net.minecraft.AbstractInventoryScreen;",
+    "replacement": "import net.minecraft.client.gui.screen.ingame.AbstractInventoryScreen;\n"
+  },
+  {
+    "original": "method_24955",
+    "replacement": "ofBottomCenter"
+  },
+  {
+    "original": "method_6067",
+    "replacement": "getAbsorptionAmount"
+  },
+  {
+    "original": "method_7854",
+    "replacement": "getDefaultStack"
+  },
+  {
+    "original": "method_43391",
+    "replacement": "updateTrackedPosition"
+  },
+  {
+    "original": "method_5641",
+    "replacement": "updatePositionAndAngles"
+  },
+  {
+    "original": "method_5628",
+    "replacement": "getId"
+  },
+  {
+    "original": "method_22862",
+    "replacement": "resetPosition"
+  },
+  {
+    "original": "method_18107",
+    "replacement": "addPlayer"
+  },
+  {
+    "original": "method_2945",
+    "replacement": "removeEntity"
+  },
+  {
+    "original": "method_1674",
+    "replacement": "getAccessToken"
+  },
+  {
+    "original": "field_6002",
+    "replacement": "world"
+  },
+  {
+    "original": "field_8317",
+    "replacement": "WHEAT_SEEDS"
+  },
+  {
+    "original": "method_43496",
+    "replacement": "sendMessage"
+  },
+  {
+    "original": "method_42473",
+    "replacement": "getGamma"
+  },
+  {
+    "original": "method_5805",
+    "replacement": "isAlive"
+  },
+  {
+    "original": "field_7498",
+    "replacement": "playerScreenHandler"
+  },
+  {
+    "original": "class_9779",
+    "replacement": "RenderTickCounter"
+  },
+  {
+    "original": "import net.minecraft.RenderTickCounter;",
+    "replacement": "import net.minecraft.client.render.RenderTickCounter;\n"
+  },
+  {
+    "original": "field_51956",
+    "replacement": "ONE"
+  },
+  {
+    "original": "class_1832",
+    "replacement": "ToolMaterial"
+  },
+  {
+    "original": "import net.minecraft.ToolMaterial;",
+    "replacement": "import net.minecraft.item.ToolMaterial;\n"
+  },
+  {
+    "original": "class_1675",
+    "replacement": "ProjectileUtil"
+  },
+  {
+    "original": "import net.minecraft.ProjectileUtil;",
+    "replacement": "import net.minecraft.entity.projectile.ProjectileUtil;\n"
+  },
+  {
+    "original": "method_18075",
+    "replacement": "raycast"
+  },
+  {
+    "original": "method_18804",
+    "replacement": "stretch"
+  },
+  {
+    "original": "method_7325",
+    "replacement": "isSpectator"
+  },
+  {
+    "original": "method_5863",
+    "replacement": "canHit"
+  },
+  {
+    "original": "class_1831",
+    "replacement": "ToolItem"
+  },
+  {
+    "original": "class_1834",
+    "replacement": "ToolMaterials"
+  },
+  {
+    "original": "method_1026",
+    "replacement": "dotProduct"
+  },
+  {
+    "original": "field_8930",
+    "replacement": "DIAMOND"
+  },
+  {
+    "original": "field_22033",
+    "replacement": "NETHERITE"
+  },
+  {
+    "original": "method_8022",
+    "replacement": "getMaterial"
+  },
+  {
+    "original": "method_6101",
+    "replacement": "isClimbing"
+  },
+  {
+    "original": "field_5919",
+    "replacement": "BLINDNESS"
+  },
+  {
+    "original": "method_5869",
+    "replacement": "isSubmergedInWater"
+  },
+  {
+    "original": "import net.minecraft.ToolItem;",
+    "replacement": "import net.minecraft.item.ToolItem;"
+  },
+  {
+    "original": "import net.minecraft.ToolMaterials;",
+    "replacement": "import net.minecraft.item.ToolMaterials;"
+  },
+  {
+    "original": "class_1041",
+    "replacement": "Window"
+  },
+  {
+    "original": "import net.minecraft.Window;",
+    "replacement": "import net.minecraft.client.util.Window;"
+  },
+  {
+    "original": "class_1041",
+    "replacement": "Window"
+  },
+  {
+    "original": "import net.minecraft.Window;",
+    "replacement": "import net.minecraft.client.util.Window;"
+  },
+  {
+    "original": "class_9801",
+    "replacement": "BuiltBuffer"
+  },
+  {
+    "original": "import net.minecraft.BuiltBuffer;",
+    "replacement": "import net.minecraft.client.render.BuiltBuffer;"
+  },
+  {
+    "original": "class_2392",
+    "replacement": "ItemStackParticleEffect"
+  },
+  {
+    "original": "import net.minecraft.ItemStackParticleEffect;",
+    "replacement": "import net.minecraft.particle.ItemStackParticleEffect;"
+  },
+  {
+    "original": "class_2547",
+    "replacement": "PacketListener"
+  },
+  {
+    "original": "import net.minecraft.PacketListener;",
+    "replacement": "import net.minecraft.network.listener.PacketListener;"
+  },
+  {
+    "original": "class_1774",
+    "replacement": "EndCrystalItem"
+  },
+  {
+    "original": "import net.minecraft.EndCrystalItem;",
+    "replacement": "import net.minecraft.item.EndCrystalItem;"
+  },
+  {
+    "original": "class_1838",
+    "replacement": "ItemUsageContext"
+  },
+  {
+    "original": "import net.minecraft.ItemUsageContext;",
+    "replacement": "import net.minecraft.item.ItemUsageContext;"
+  },
+  {
+    "original": "class_4604",
+    "replacement": "Frustum"
+  },
+  {
+    "original": "import net.minecraft.Frustum;",
+    "replacement": "import net.minecraft.client.render.Frustum;"
+  },
+  {
+    "original": "class_284",
+    "replacement": "GlUniform"
+  },
+  {
+    "original": "import net.minecraft.GlUniform;",
+    "replacement": "import net.minecraft.client.gl.GlUniform;"
+  },
+  {
+    "original": "class_769",
+    "replacement": "BuiltChunkStorage"
+  },
+  {
+    "original": "import net.minecraft.BuiltChunkStorage;",
+    "replacement": "import net.minecraft.client.render.BuiltChunkStorage;"
+  },
+  {
+    "original": "class_3944",
+    "replacement": "OpenScreenS2CPacket"
+  },
+  {
+    "original": "import net.minecraft.OpenScreenS2CPacket;",
+    "replacement": "import net.minecraft.network.packet.s2c.play.OpenScreenS2CPacket;"
+  },
+  {
+    "original": "class_1743",
+    "replacement": "AxeItem"
+  },
+  {
+    "original": "import net.minecraft.AxeItem;",
+    "replacement": "import net.minecraft.item.AxeItem;"
+  },
+  {
+    "original": "class_2432",
+    "replacement": "VanillaChestLootTableGenerator"
+  },
+  {
+    "original": "import net.minecraft.VanillaChestLootTableGenerator;",
+    "replacement": "import net.minecraft.data.server.loottable.vanilla.VanillaChestLootTableGenerator;"
+  },
+  {
+    "original": "class_1819",
+    "replacement": "ShieldItem"
+  },
+  {
+    "original": "import net.minecraft.ShieldItem;",
+    "replacement": "import net.minecraft.item.ShieldItem;"
+  },
+  {
+    "original": "class_9334",
+    "replacement": "DataComponentTypes"
+  },
+  {
+    "original": "import net.minecraft.DataComponentTypes;",
+    "replacement": "import net.minecraft.component.DataComponentTypes;"
+  },
+  {
+    "original": "class_2393",
+    "replacement": "KelpBlock"
+  },
+  {
+    "original": "import net.minecraft.KelpBlock;",
+    "replacement": "import net.minecraft.block.KelpBlock;"
+  },
+  {
+    "original": "class_1811",
+    "replacement": "RangedWeaponItem"
+  },
+  {
+    "original": "import net.minecraft.RangedWeaponItem;",
+    "replacement": "import net.minecraft.item.RangedWeaponItem;"
+  },
+  {
+    "original": "class_2664",
+    "replacement": "ExplosionS2CPacket"
+  },
+  {
+    "original": "import net.minecraft.ExplosionS2CPacket;",
+    "replacement": "import net.minecraft.network.packet.s2c.play.ExplosionS2CPacket;"
+  },
+  {
+    "original": "class_2813",
+    "replacement": "ClickSlotC2SPacket"
+  },
+  {
+    "original": "import net.minecraft.ClickSlotC2SPacket;",
+    "replacement": "import net.minecraft.network.packet.c2s.play.ClickSlotC2SPacket;"
+  },
+  {
+    "original": "class_2879",
+    "replacement": "HandSwingC2SPacket"
+  },
+  {
+    "original": "import net.minecraft.HandSwingC2SPacket;",
+    "replacement": "import net.minecraft.network.packet.c2s.play.HandSwingC2SPacket;"
+  },
+  {
+    "original": "class_2720",
+    "replacement": "ResourcePackSendS2CPacket"
+  },
+  {
+    "original": "import net.minecraft.ResourcePackSendS2CPacket;",
+    "replacement": "import net.minecraft.network.packet.s2c.common.ResourcePackSendS2CPacket;"
+  },
+  {
+    "original": "class_2856",
+    "replacement": "ResourcePackStatusC2SPacket"
+  },
+  {
+    "original": "import net.minecraft.ResourcePackStatusC2SPacket;",
+    "replacement": "import net.minecraft.network.packet.c2s.common.ResourcePackStatusC2SPacket;"
+  },
+  {
+    "original": "class_2670",
+    "replacement": "KeepAliveS2CPacket"
+  },
+  {
+    "original": "import net.minecraft.KeepAliveS2CPacket;",
+    "replacement": "import net.minecraft.network.packet.s2c.common.KeepAliveS2CPacket;"
+  },
+  {
+    "original": "class_2827",
+    "replacement": "KeepAliveC2SPacket"
+  },
+  {
+    "original": "import net.minecraft.KeepAliveC2SPacket;",
+    "replacement": "import net.minecraft.network.packet.c2s.common.KeepAliveC2SPacket;"
+  },
+  {
+    "original": "class_2902",
+    "replacement": "Heightmap"
+  },
+  {
+    "original": "import net.minecraft.Heightmap;",
+    "replacement": "import net.minecraft.world.Heightmap;"
+  },
+  {
+    "original": "class_7923",
+    "replacement": "Registries"
+  },
+  {
+    "original": "import net.minecraft.Registries;",
+    "replacement": "import net.minecraft.registry.Registries;"
+  },
+  {
+    "original": "class_8251",
+    "replacement": "VertexSorter"
+  },
+  {
+    "original": "import net.minecraft.VertexSorter;",
+    "replacement": "import com.mojang.blaze3d.systems.VertexSorter;"
+  },
+  {
+    "original": "method_60827",
+    "replacement": "begin"
+  },
+  {
+    "original": "method_60800",
+    "replacement": "end"
+  },
+  {
+    "original": "method_43473",
+    "replacement": "empty"
+  },
+  {
+    "original": "method_56131",
+    "replacement": "setInitialFocus"
+  },
+  {
+    "original": "method_4480",
+    "replacement": "getWidth"
+  },
+  {
+    "original": "method_4507",
+    "replacement": "getHeight"
+  },
+  {
+    "original": "method_25421",
+    "replacement": "shouldPause"
+  },
+  {
+    "original": "method_25419",
+    "replacement": "close"
+  },
+  {
+    "original": "method_29970",
+    "replacement": "setScreenAndRender"
+  },
+  {
+    "original": "method_25437",
+    "replacement": "isPaste"
+  },
+  {
+    "original": "method_1460",
+    "replacement": "getClipboard"
+  },
+  {
+    "original": "method_25438",
+    "replacement": "isCopy"
+  },
+  {
+    "original": "method_25422",
+    "replacement": "shouldCloseOnEsc"
+  },
+  {
+    "original": "method_8041",
+    "replacement": "getStack"
+  },
+  {
+    "original": "method_7934",
+    "replacement": "decrement"
+  },
+  {
+    "original": "method_22973",
+    "replacement": "getBasicProjectionMatrix"
+  },
+  {
+    "original": "method_3196",
+    "replacement": "getFov"
+  },
+  {
+    "original": "method_15987",
+    "replacement": "isKeyPressed"
+  },
+  {
+    "original": "method_6052",
+    "replacement": "getAttacking"
+  },
+  {
+    "original": "method_60636",
+    "replacement": "getLastFrameDuration"
+  },
+  {
+    "original": "method_57347",
+    "replacement": "getComponents"
+  },
+  {
+    "original": "method_57832",
+    "replacement": "contains"
+  },
+  {
+    "original": "method_17780",
+    "replacement": "getSide"
+  },
+  {
+    "original": "method_45474",
+    "replacement": "isReplaceable"
+  },
+  {
+    "original": "method_5745",
+    "replacement": "raycast"
+  },
+  {
+    "original": "method_3054",
+    "replacement": "addBlockBreakingParticles"
+  },
+  {
+    "original": "method_2910",
+    "replacement": "attackBlock"
+  },
+  {
+    "original": "method_2902",
+    "replacement": "updateBlockBreakingProgress"
+  },
+  {
+    "original": "method_2924",
+    "replacement": "hasLimitedAttackSpeed"
+  },
+  {
+    "original": "method_7350",
+    "replacement": "resetLastAttackedTicks"
+  },
+  {
+    "original": "method_49107",
+    "replacement": "getLastAttacker"
+  },
+  {
+    "original": "method_6063",
+    "replacement": "getMaxHealth"
+  },
+  {
+    "original": "method_7677",
+    "replacement": "getStack"
+  },
+  {
+    "original": "method_34209",
+    "replacement": "handle"
+  },
+  {
+    "original": "method_34219",
+    "replacement": "interact"
+  },
+  {
+    "original": "method_34220",
+    "replacement": "interactAt"
+  },
+  {
+    "original": "method_34218",
+    "replacement": "attack"
+  },
+  {
+    "original": "method_5768",
+    "replacement": "kill"
+  },
+  {
+    "original": "method_31745",
+    "replacement": "setRemoved"
+  },
+  {
+    "original": "method_36209",
+    "replacement": "onRemoved"
+  },
+  {
+    "original": "method_52787",
+    "replacement": "sendPacket"
+  },
+  {
+    "original": "method_7372",
+    "replacement": "getArmorStack"
+  },
+  {
+    "original": "method_52906",
+    "replacement": "send"
+  },
+  {
+    "original": "method_18799",
+    "replacement": "setVelocity"
+  },
+  {
+    "original": "method_3279",
+    "replacement": "reload"
+  },
+  {
+    "original": "method_1036",
+    "replacement": "crossProduct"
+  },
+  {
+    "original": "method_11517",
+    "replacement": "getId"
+  },
+  {
+    "original": "method_1558",
+    "replacement": "getCurrentServerEntry"
+  },
+  {
+    "original": "method_12021",
+    "replacement": "getBlockEntityPositions"
+  },
+  {
+    "original": "method_8321",
+    "replacement": "getBlockEntity"
+  },
+  {
+    "original": "method_1560",
+    "replacement": "getCameraEntity"
+  },
+  {
+    "original": "method_44443",
+    "replacement": "draw"
+  },
+  {
+    "original": "method_52810",
+    "replacement": "getSkinTextures"
+  },
+  {
+    "original": "method_46558",
+    "replacement": "toCenterPos"
+  },
+  {
+    "original": "method_26220",
+    "replacement": "getCollisionShape"
+  },
+  {
+    "original": "method_997",
+    "replacement": "offset"
+  },
+  {
+    "original": "method_45325",
+    "replacement": "getAttributeValue"
+  },
+  {
+    "original": "method_48802",
+    "replacement": "playerAttack"
+  },
+  {
+    "original": "method_48812",
+    "replacement": "mobAttack"
+  },
+  {
+    "original": "method_59958",
+    "replacement": "getWeaponStack"
+  },
+  {
+    "original": "method_5765",
+    "replacement": "hasVehicle"
+  },
+  {
+    "original": "method_8500",
+    "replacement": "getWorldChunk"
+  },
+  {
+    "original": "method_12032",
+    "replacement": "getHeightmap"
+  },
+  {
+    "original": "method_12603",
+    "replacement": "get"
+  },
+  {
+    "original": "method_31477",
+    "replacement": "getBlockX"
+  },
+  {
+    "original": "method_31479",
+    "replacement": "getBlockZ"
+  },
+  {
+    "original": "method_31478",
+    "replacement": "getBlockY"
+  },
+  {
+    "original": "method_48827",
+    "replacement": "fall"
+  },
+  {
+    "original": "method_5514",
+    "replacement": "isScaledWithDifficulty"
+  },
+  {
+    "original": "method_5497",
+    "replacement": "getInflictedDamage"
+  },
+  {
+    "original": "method_2383",
+    "replacement": "onMouseClick"
+  },
+  {
+    "original": "method_47983",
+    "replacement": "getEntry"
+  },
+  {
+    "original": "method_57824",
+    "replacement": "get"
+  },
+  {
+    "original": "method_57397",
+    "replacement": "getEffects"
+  },
+  {
+    "original": "method_15340",
+    "replacement": "clamp"
+  },
+  {
+    "original": "method_12271",
+    "replacement": "getYaw"
+  },
+  {
+    "original": "method_12270",
+    "replacement": "getPitch"
+  },
+  {
+    "original": "method_11736",
+    "replacement": "getYaw"
+  },
+  {
+    "original": "method_11739",
+    "replacement": "getPitch"
+  },
+  {
+    "original": "field_22787",
+    "replacement": "client"
+  },
+  {
+    "original": "field_1774",
+    "replacement": "keyboard"
+  },
+  {
+    "original": "field_3937",
+    "replacement": "client"
+  },
+  {
+    "original": "field_3716",
+    "replacement": "blockBreakingCooldown"
+  },
+  {
+    "original": "field_18765",
+    "replacement": "camera"
+  },
+  {
+    "original": "field_1655",
+    "replacement": "boundKey"
+  },
+  {
+    "original": "field_1678",
+    "replacement": "client"
+  },
+  {
+    "original": "field_1704",
+    "replacement": "window"
+  },
+  {
+    "original": "field_1779",
+    "replacement": "client"
+  },
+  {
+    "original": "field_1713",
+    "replacement": "particleManager"
+  },
+  {
+    "original": "field_1771",
+    "replacement": "attackCooldown"
+  },
+  {
+    "original": "field_1769",
+    "replacement": "worldRenderer"
+  },
+  {
+    "original": "field_3910",
+    "replacement": "pressingForward"
+  },
+  {
+    "original": "field_3761",
+    "replacement": "address"
+  },
+  {
+    "original": "field_7479",
+    "replacement": "flying"
+  },
+  {
+    "original": "field_41174",
+    "replacement": "STATUS_EFFECT"
+  },
+  {
+    "original": "field_43361",
+    "replacement": "BY_Z"
+  },
+  {
+    "original": "field_50075",
+    "replacement": "FOOD"
+  },
+  {
+    "original": "field_5911",
+    "replacement": "WEAKNESS"
+  },
+  {
+    "original": "field_13016",
+    "replacement": "ACCEPTED"
+  },
+  {
+    "original": "field_13017",
+    "replacement": "SUCCESSFULLY_LOADED"
+  },
+  {
+    "original": "field_10443",
+    "replacement": "ENDER_CHEST"
+  },
+  {
+    "original": "field_23721",
+    "replacement": "GENERIC_ATTACK_DAMAGE"
+  },
+  {
+    "original": "field_5906",
+    "replacement": "SLOW_FALLING"
+  },
+  {
+    "original": "field_5902",
+    "replacement": "LEVITATION"
+  },
+  {
+    "original": "field_13197",
+    "replacement": "MOTION_BLOCKING"
+  },
+  {
+    "original": "field_36338",
+    "replacement": "WATER"
+  },
+  {
+    "original": "field_5913",
+    "replacement": "JUMP_BOOST"
+  },
+  {
+    "original": "field_23724",
+    "replacement": "GENERIC_ARMOR"
+  },
+  {
+    "original": "field_49651",
+    "replacement": "POTION_CONTENTS"
+  },
+  {
+    "original": "field_27380",
+    "replacement": "TRIANGLE_STRIP"
+  }
+]
